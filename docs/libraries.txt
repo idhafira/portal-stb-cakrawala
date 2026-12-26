@@ -1,7 +1,7 @@
 =====================================================================
 DAFTAR PUSTAKA / LIBRARIES
 Portal Sekolah Tinggi Bisnis Cakrawala (STB Cakrawala)
-UAS Praktik Web — Muhammad Idhafi Ramadhan — C050425010 — WEB 3B
+UAS Pemrograman Berbasis Web — Muhammad Idhafi Ramadhan — C050425010 — WEB 3B
 Project 5: Sekolah Tinggi Bisnis — Modul Inkubator Bisnis & Produk
 =====================================================================
 

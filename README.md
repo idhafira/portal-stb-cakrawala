@@ -1,13 +1,13 @@
 # Portal Sekolah Tinggi Bisnis Cakrawala (STB Cakrawala)
 
-Portal institusi perguruan tinggi fiktif dengan modul **Inkubator Bisnis Mahasiswa dan Produk**, dibangun untuk UAS Praktik Web (Project 5 — Sekolah Tinggi Bisnis).
+Portal institusi perguruan tinggi fiktif dengan modul **Inkubator Bisnis Mahasiswa dan Produk**, dibangun untuk UAS Pemrograman Berbasis Web (Project 5 — Sekolah Tinggi Bisnis).
 
 | | |
 |---|---|
 | **Mahasiswa** | Muhammad Idhafi Ramadhan |
 | **NIM** | C050425010 |
 | **Kelas / absen** | WEB 3B / 5 |
-| **Mata kuliah** | Praktik Web — UAS berbasis project |
+| **Mata kuliah** | Pemrograman Berbasis Web — UAS berbasis project |
 | **Institusi (fiktif)** | Sekolah Tinggi Bisnis Cakrawala, Bandung |
 | **Modul khusus** | Inkubator Bisnis Mahasiswa dan Produk (`startups`, `startup_products`) |
 

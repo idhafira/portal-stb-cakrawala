@@ -10,7 +10,7 @@
 | Modul khusus | Inkubator Bisnis Mahasiswa dan Produk (`startups`, `startup_products`) |
 | Mahasiswa | Muhammad Idhafi Ramadhan — C050425010 |
 | Kelas / absen | WEB 3B / 5 |
-| Mata kuliah | Praktik Web (UAS berbasis project) |
+| Mata kuliah | Pemrograman Berbasis Web (UAS berbasis project) |
 | Versi dokumen | 1.0 |
 | Tanggal | 27 Desember 2026 |
 | Batas pengumpulan | 29 Desember 2026 (Edlink) |
