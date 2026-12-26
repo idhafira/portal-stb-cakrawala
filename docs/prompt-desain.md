@@ -353,18 +353,20 @@ Isi tabel ini setelah revisi dijalankan di Stitch (jangan dikarang; isi sesuai y
 
 | Revisi | Tanggal | Layar yang diubah | Ringkasan perubahan | Bukti |
 |---|---|---|---|---|
-| 1 | | | | `revisi/revisi-1-sebelum-beranda.png`, `revisi-1-sesudah-beranda.png`, `revisi-1-sebelum-inkubator.png`, `revisi-1-sesudah-inkubator.png` |
-| 2 | | | | `revisi/revisi-2-sebelum-beranda-mobile.png`, `revisi-2-sesudah-beranda-mobile.png`, `revisi-2-sebelum-inkubator-mobile.png`, `revisi-2-sesudah-inkubator-mobile.png`, `revisi-2-sebelum-startup-detail-mobile.png`, `revisi-2-sesudah-startup-detail-mobile.png` |
+| 1 | 26 Des 2026 | 31 layar dari 32 (15 desktop + 16 mobile); dashboard admin desktop tidak berubah | Konsistensi visual: emas hanya untuk CTA/eyebrow/nav aktif/badge penting; kartu 16 px + border 1 px `#E2E8F0` + satu shadow; tombol/input radius 12 px; satu H1 per halaman, hierarki H2 36/28, body 16/15 line-height 1,6; ritme 8 px, padding section 80/56; kontras; navbar/footer/stat strip selaras; banner CTA beranda jadi navy; H1 form tambah berita mobile dilengkapi | `revisi/revisi-1-sebelum-beranda.png`, `revisi-1-sesudah-beranda.png`, `revisi-1-sebelum-inkubator.png`, `revisi-1-sesudah-inkubator.png`, `revisi-1-sebelum-admin.png`, `revisi-1-sesudah-admin.png` |
+| 2 | 26 Des 2026 | 16 layar mobile (beranda, berita index/detail, pengumuman index/detail, profil, program studi, fasilitas, inkubator list, startup detail, login admin, dashboard admin, berita list/create, startup create, pengguna); 16 layar desktop tidak diubah | Target sentuh 44 px (tombol menu, tautan menu mobile, pagination, chip filter, tombol/field admin, kontrol login); chip filter aktif berlabel `Kategori: ...` / `Status: ...` dan dapat dihapus; empty state Inkubator; quick facts 2×2 dan kartu produk sama tinggi; drawer off-canvas admin + tabel scroll dalam wrapper; repeater produk nyaman di 360 px. Catatan: sebagian tautan teks sekunder publik masih di bawah 44 px (dirapikan saat implementasi Laravel) | `revisi/revisi-2-sebelum-beranda-mobile.png`, `revisi-2-sesudah-beranda-mobile.png`, `revisi-2-sebelum-inkubator-mobile.png`, `revisi-2-sesudah-inkubator-mobile.png`, `revisi-2-sebelum-startup-detail-mobile.png`, `revisi-2-sesudah-startup-detail-mobile.png`, `revisi-2-sebelum-admin-mobile.png`, `revisi-2-sesudah-admin-mobile.png` |
 
 ### Checklist Bukti Desain
 
-- [ ] `stitch/01-proyek-baru.png` — halaman proyek Stitch (Tugas 3)
-- [ ] `stitch/02`–`18` — semua layar publik, modul Inkubator, dan admin (Tugas 4)
-- [ ] Revisi 1, beranda: `revisi/revisi-1-sebelum-beranda.png` dan `revisi-1-sesudah-beranda.png` (Tugas 4)
-- [ ] Revisi 1, Inkubator daftar: `revisi/revisi-1-sebelum-inkubator.png` dan `revisi-1-sesudah-inkubator.png` (Tugas 4)
-- [ ] Revisi 2, beranda mobile: `revisi/revisi-2-sebelum-beranda-mobile.png` dan `revisi-2-sesudah-beranda-mobile.png` (Tugas 4)
-- [ ] Revisi 2, Inkubator mobile: `revisi/revisi-2-sebelum-inkubator-mobile.png` dan `revisi-2-sesudah-inkubator-mobile.png` (Tugas 4)
-- [ ] Revisi 2, detail startup mobile: `revisi/revisi-2-sebelum-startup-detail-mobile.png` dan `revisi-2-sesudah-startup-detail-mobile.png` (Tugas 4)
-- [ ] `stitch/20-api-key-tersamar.png` — API key Stitch disamarkan (Tugas 5)
+- [x] `stitch/01-proyek-baru.png` — halaman proyek Stitch (Tugas 3)
+- [x] `stitch/02`–`18` — semua layar publik, modul Inkubator, dan admin (Tugas 4)
+- [x] Revisi 1, beranda: `revisi/revisi-1-sebelum-beranda.png` dan `revisi-1-sesudah-beranda.png` (Tugas 4)
+- [x] Revisi 1, Inkubator daftar: `revisi/revisi-1-sebelum-inkubator.png` dan `revisi-1-sesudah-inkubator.png` (Tugas 4)
+- [x] Revisi 2, beranda mobile: `revisi/revisi-2-sebelum-beranda-mobile.png` dan `revisi-2-sesudah-beranda-mobile.png` (Tugas 4)
+- [x] Revisi 2, Inkubator mobile: `revisi/revisi-2-sebelum-inkubator-mobile.png` dan `revisi-2-sesudah-inkubator-mobile.png` (Tugas 4)
+- [x] Revisi 2, detail startup mobile: `revisi/revisi-2-sebelum-startup-detail-mobile.png` dan `revisi-2-sesudah-startup-detail-mobile.png` (Tugas 4)
+- [x] `stitch/20-api-key-tersamar.png` — API key Stitch disamarkan (Tugas 5)
+- [ ] `stitch/19-daftar-proyek.png` — halaman daftar proyek Stitch (Tugas 4)
 - [ ] `docs/stitch-mcp-output.txt` + isi folder `design/` (Tugas 6)
-- [ ] Tabel Daftar Revisi di atas sudah diisi
+- [x] Tabel Daftar Revisi di atas sudah diisi
+- [x] Bukti tambahan: `stitch/mobile/` (16 layar mobile final), `stitch/proses/` (7 screenshot proses dari `SS.docx`), `revisi/revisi-1-*-admin.png` (form startup desktop), dan `revisi/revisi-2-*-admin-mobile.png` (form startup + drawer mobile)
