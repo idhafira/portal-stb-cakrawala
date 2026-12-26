@@ -1,0 +1,106 @@
+=====================================================================
+DAFTAR PUSTAKA / LIBRARIES
+Portal Sekolah Tinggi Bisnis Cakrawala (STB Cakrawala)
+UAS Praktik Web — Muhammad Idhafi Ramadhan — C050425010 — WEB 3B
+Project 5: Sekolah Tinggi Bisnis — Modul Inkubator Bisnis & Produk
+=====================================================================
+
+Berkas ini memenuhi ketentuan Bagian D butir 1: tautan proyek online
+memuat rangkaian (diagram), kode, dan pustaka (libraries.txt).
+Diagram arsitektur, ERD, sitemap, dan alur akses tersedia di:
+  docs/diagram.md
+
+Versi pasti setiap paket mengikuti composer.lock dan package-lock.json
+setelah proyek dipasang. Perbarui bagian versi bila perlu.
+
+---------------------------------------------------------------------
+1. BACKEND (PHP / Composer)
+---------------------------------------------------------------------
+PHP 8.3+                     Runtime bahasa pemrograman
+laravel/framework  ^13.0     Framework utama: routing, Eloquent ORM,
+                             Blade, validasi, autentikasi session,
+                             middleware, queue/event
+laravel/tinker               REPL Laravel untuk debugging (bawaan)
+league/flysystem-aws-s3-v3   Driver S3-compatible untuk Supabase
+                             Storage saat MEDIA_DISK=s3 (produksi)
+phpunit/phpunit              Framework feature test (bawaan Laravel)
+fakerphp/faker               Data dummy untuk factory dan seeder
+                             (bawaan Laravel)
+mockery/mockery              Mocking saat pengujian (bawaan Laravel)
+nunomaduro/collision         Tampilan error CLI yang rapi (bawaan)
+laravel/pail                 Melihat log aplikasi via terminal (dev)
+laravel/pint                 Formatter kode PHP (dev)
+
+---------------------------------------------------------------------
+2. FRONTEND (Node.js / npm)
+---------------------------------------------------------------------
+Node.js 20+                  Runtime build tool
+vite                         Bundler aset CSS/JS (bawaan Laravel)
+laravel-vite-plugin          Integrasi Vite dengan Laravel
+tailwindcss v4               Utility-first CSS; token warna dan font
+                             didefinisikan dengan @theme di
+                             resources/css/app.css
+@tailwindcss/vite            Plugin Tailwind CSS v4 untuk Vite
+alpinejs                     Interaksi ringan: menu mobile, drawer
+                             admin, konfirmasi hapus, repeater produk
+axios                        HTTP client bawaan Laravel (bootstrap.js)
+
+Font:
+Plus Jakarta Sans (400-800)  Dimuat via Google Fonts di layout
+
+Ikon:
+Heroicons (inline SVG)       Tidak ada paket ikon eksternal
+
+Tidak dipakai (disengaja):
+Bootstrap, jQuery, React, Vue, DataTables, library chart eksternal,
+atau CDN komponen berat. UI dibangun dengan Blade + Tailwind CSS +
+Alpine.js agar ringan dan sesuai stack wajib UAS.
+
+---------------------------------------------------------------------
+3. DATABASE DAN PENYIMPANAN BERKAS
+---------------------------------------------------------------------
+MySQL 8.x                    Database lokal saat pengembangan
+PostgreSQL 15+ (Supabase)    Database produksi (Transaksi pooler)
+Supabase Storage             Bucket "images" (public) untuk logo,
+                             gambar berita/pengumuman/prodi/fasilitas,
+                             gambar produk, dan lampiran PDF
+Disk "public" Laravel        Media lokal saat pengembangan
+                             (php artisan storage:link)
+
+Pemilihan disk memakai env MEDIA_DISK:
+  lokal      -> MEDIA_DISK=public
+  produksi   -> MEDIA_DISK=s3
+
+---------------------------------------------------------------------
+4. AUTENTIKASI, OTORISASI, DAN VALIDASI
+---------------------------------------------------------------------
+Session guard Laravel        Login/logout, "Ingat saya", CSRF
+Middleware role kustom       App\Http\Middleware\EnsureUserRole
+                             alias "role" (role:admin,editor dan
+                             role:admin)
+FormRequest Laravel          Seluruh validasi server-side
+Rule::in(...)                Validasi role, status, dan kategori
+Str::slug                    Pembuatan slug unik otomatis
+
+---------------------------------------------------------------------
+5. HOSTING DAN DEPLOYMENT
+---------------------------------------------------------------------
+Vercel                       Hosting online (PHP runtime serverless)
+GitHub                       Repositori kode sumber
+Google Stitch                Perancangan desain UI (dengan MCP)
+Antigravity IDE              IDE + MCP Stitch untuk ekspor desain
+OpenCode                     Agen AI untuk membangun frontend/backend
+
+---------------------------------------------------------------------
+6. TOOLS PENDUKUNG
+---------------------------------------------------------------------
+Composer 2                   Manajemen dependensi PHP
+npm                          Manajemen dependensi JavaScript
+Git                          Version control
+Supabase CLI / dashboard      Pengelolaan database dan Storage
+Browser DevTools             Uji responsif 360 px dan 1366 px
+Word / PDF tool              Penyusunan laporan praktikum
+
+=====================================================================
+Catatan: berkas ini tidak memuat kredensial, API key, maupun password.
+=====================================================================

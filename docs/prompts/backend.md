@@ -240,7 +240,7 @@ Buat FormRequest untuk Berita, Pengumuman, Startup, ProgramStudi, Fasilitas, Pen
 
 ## 9. Seeder dan Factory
 - DatabaseSeeder memanggil UserSeeder, ProdiSeeder, FasilitasSeeder, BeritaSeeder, PengumumanSeeder, StartupSeeder.
-- UserSeeder: updateOrCreate by email. Admin: env('ADMIN_EMAIL', 'admin@stbcakrawala.test') / env('ADMIN_PASSWORD', 'Admin#2026') role admin, name 'Admin STB Cakrawala'. Editor: env('EDITOR_EMAIL', 'editor@stbcakrawala.test') / env('EDITOR_PASSWORD', 'Editor#2026') role editor, name 'Editor STB Cakrawala'. JANGAN menaruh kredensial produksi di kode; nilai env hanya untuk lokal.
+- UserSeeder: updateOrCreate by email. Admin: env('ADMIN_EMAIL', 'admin@stbcakrawala.test') dan env('ADMIN_PASSWORD') role admin, name 'Admin STB Cakrawala'. Editor: env('EDITOR_EMAIL', 'editor@stbcakrawala.test') dan env('EDITOR_PASSWORD') role editor, name 'Editor STB Cakrawala'. JANGAN menulis password default di kode, seeder, .env.example, atau dokumen yang di-commit. Jika ADMIN_PASSWORD atau EDITOR_PASSWORD kosong, seeder wajib melempar RuntimeException dengan pesan jelas, misalnya "Isi ADMIN_PASSWORD dan EDITOR_PASSWORD di .env". .env.example hanya berisi ADMIN_EMAIL=admin@stbcakrawala.test, EDITOR_EMAIL=editor@stbcakrawala.test, ADMIN_PASSWORD=, dan EDITOR_PASSWORD= tanpa nilai password.
 - ProdiSeeder: S1 Manajemen (Sarjana Manajemen (S.M.)), S1 Akuntansi (Sarjana Akuntansi (S.Ak.)), S1 Bisnis Digital (Sarjana Bisnis Digital (S.Bns.)), akreditasi 'Baik Sekali', deskripsi masing-masing 2-3 kalimat.
 - FasilitasSeeder: Laboratorium Bisnis Digital, Ruang Inkubator, Perpustakaan Bisnis, Co-working Space.
 - BeritaSeeder: 6 berita published dengan published_at di masa lalu, penulis admin, ringkasan dan isi 3-4 paragraf; judul contoh: "STB Cakrawala Resmikan Ruang Inkubator Baru", "Mahasiswa Bisnis Digital Raih Juara Kompetisi Nasional", "Seminar Kewirausahaan Hadirkan 5 Pendiri Startup", "Program Mentoring Bisnis Batch 7 Resmi Dibuka", "Kerja Sama dengan 10 UMKM Bandung", "Pameran Produk Mahasiswa Semester Ganjil".
@@ -308,8 +308,8 @@ Setelah semua lulus, jalankan `php artisan test` dan simpan output lengkapnya ke
 
 ## Setelah Prompt Backend Dijalankan
 
-1. Pastikan `.env` lokal memakai MySQL (`DB_CONNECTION=mysql`), lalu jalankan `php artisan migrate:fresh --seed`.
-2. Catat akun lokal: `admin@stbcakrawala.test` / `Admin#2026` dan `editor@stbcakrawala.test` / `Editor#2026` (hanya untuk lokal). Ganti dengan kredensial kuat sebelum produksi.
+1. Pastikan `.env` lokal memakai MySQL (`DB_CONNECTION=mysql`). Isi juga `ADMIN_PASSWORD` dan `EDITOR_PASSWORD` di `.env` lokal (minimal 8 karakter, hanya untuk lokal dan tidak boleh di-commit), lalu jalankan `php artisan migrate:fresh --seed`.
+2. Catat akun lokal `admin@stbcakrawala.test` dan `editor@stbcakrawala.test` beserta password yang Anda isi sendiri di `.env` lokal (hanya untuk uji manual). Jangan menulis password tersebut di kode, dokumen, atau screenshot. Gunakan kredensial kuat yang berbeda sebelum produksi.
 3. Uji manual di browser: login admin, CRUD modul, login editor dan coba buka `/admin/pengguna` (harus 403).
 4. Ambil screenshot hasil test dan simpan ke `docs/hasil-test.txt`.
 5. Lanjutkan ke Supabase (migrasi PostgreSQL + Storage) lalu Vercel.

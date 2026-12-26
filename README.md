@@ -1,0 +1,127 @@
+# Portal Sekolah Tinggi Bisnis Cakrawala (STB Cakrawala)
+
+Portal institusi perguruan tinggi fiktif dengan modul **Inkubator Bisnis Mahasiswa dan Produk**, dibangun untuk UAS Praktik Web (Project 5 — Sekolah Tinggi Bisnis).
+
+| | |
+|---|---|
+| **Mahasiswa** | Muhammad Idhafi Ramadhan |
+| **NIM** | C050425010 |
+| **Kelas / absen** | WEB 3B / 5 |
+| **Mata kuliah** | Praktik Web — UAS berbasis project |
+| **Institusi (fiktif)** | Sekolah Tinggi Bisnis Cakrawala, Bandung |
+| **Modul khusus** | Inkubator Bisnis Mahasiswa dan Produk (`startups`, `startup_products`) |
+
+## Tautan Penting
+
+| Kebutuhan | Tautan | Status |
+|---|---|---|
+| Aplikasi online (Vercel) | _diisi setelah deploy_ | Belum |
+| Repositori GitHub | _diisi setelah push_ | Belum |
+| Video demo YouTube (5–8 menit, unlisted/public) | _diisi setelah rekam_ | Belum |
+| Laporan praktikum PDF | `Laporan_UAS_WEB_Muhammad_Idhafi_Ramadhan_C050425010.pdf` | Belum |
+| Akun admin uji | dikirim terpisah ke dosen (bukan di repositori ini) | — |
+
+> Jangan pernah menaruh `.env`, API key, password, atau connection string database di repositori ini.
+
+## Fitur
+
+**Publik (tanpa login)**
+- Beranda: hero, strip statistik, sambutan Direktur, berita & pengumuman terbaru, program studi, section Inkubator Bisnis, fasilitas, CTA, footer.
+- Berita (`/berita`, `/berita/{slug}`): pencarian, paginasi, hanya konten `published`.
+- Pengumuman (`/pengumuman`, `/pengumuman/{slug}`): paginasi, unduh lampiran PDF.
+- Profil (`/profil`): sambutan, visi-misi, nilai.
+- Program studi (`/program-studi`) dan fasilitas (`/fasilitas`).
+- **Inkubator Bisnis** (`/inkubator`, `/inkubator/{slug}`): pencarian nama/founder, filter kategori, filter status, paginasi, detail startup beserta produk dan harga Rupiah.
+
+**Panel admin (`/admin`, wajib login)**
+- Dashboard ringkas dengan statistik dan konten terbaru.
+- CRUD Berita dan Pengumuman (gambar, PDF, status draft/published, slug unik otomatis).
+- CRUD Startup + Produk dengan repeater Alpine.js (minimal 1 produk, transaksi database, hapus file lama, cascade delete).
+- CRUD Program Studi, Fasilitas, dan Pengguna (admin saja).
+
+**Hak akses**
+
+| Modul | Admin | Editor | Publik |
+|---|---|---|---|
+| Dashboard, Berita, Pengumuman, Startup + Produk | Ya | Ya | Baca yang published |
+| Program Studi, Fasilitas, Pengguna | Ya | **403** | Baca (prodi & fasilitas) |
+| Halaman publik | Ya | Ya | Ya |
+
+## Stack
+
+Laravel 13 · Blade · Tailwind CSS v4 · Alpine.js · Vite · MySQL (lokal) → PostgreSQL Supabase (produksi) · Supabase Storage → Vercel.
+Daftar lengkap pustaka: [`docs/libraries.txt`](docs/libraries.txt).
+
+## Struktur Repositori
+
+```text
+portal-uas/
+├─ README.md
+├─ AGENTS.md                     # panduan agen AI di repositori ini
+├─ app/ database/ resources/ routes/ tests/   # kode Laravel 13
+├─ design/                       # hasil ekspor desain Stitch via MCP
+└─ docs/
+   ├─ PRD.md                     # Product Requirements Document
+   ├─ diagram.md                 # arsitektur, ERD, sitemap, alur akses
+   ├─ libraries.txt              # daftar pustaka
+   ├─ prompt-desain.md           # prompt Google Stitch + revisi
+   ├─ prompts/
+   │  ├─ frontend.md             # prompt agen frontend
+   │  ├─ backend.md              # prompt agen backend
+   │  └─ perbaikan-agen.md       # log prompt perbaikan error
+   ├─ screenshots/               # bukti tangkapan layar
+   │  ├─ stitch/ revisi/ desktop-1366/ mobile-360/ supabase/ vercel/
+   ├─ hasil-test.txt             # output `php artisan test`
+   ├─ stitch-mcp-output.txt      # output perintah MCP Stitch
+   └─ laporan/                   # sumber laporan praktikum
+```
+
+## Menjalankan di Lokal
+
+Prasyarat: PHP 8.3+, Composer 2, Node.js 20+, MySQL 8 (mis. Laragon/XAMPP).
+
+```powershell
+composer install
+npm install
+Copy-Item .env.example .env
+php artisan key:generate
+# sesuaikan DB_* di .env, lalu:
+php artisan migrate --seed
+php artisan storage:link
+npm run dev
+php artisan serve
+```
+
+- `MEDIA_DISK=public` untuk lokal; `MEDIA_DISK=s3` untuk Supabase Storage di produksi.
+- Akun awal dibuat seeder dari variabel `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `EDITOR_EMAIL`, `EDITOR_PASSWORD` di `.env` (lihat `.env.example`). Kredensial tidak ditulis di repositori.
+- Buka `http://127.0.0.1:8000` untuk portal publik dan `http://127.0.0.1:8000/login` untuk panel admin.
+
+## Pengujian
+
+```powershell
+php artisan test
+npm run build
+```
+
+Hasil `php artisan test` disimpan ke `docs/hasil-test.txt`. Minimal 9 feature test mencakup halaman publik, autentikasi, slug unik, validasi server, akses 403 editor, filter inkubator, dan CRUD startup + produk.
+
+## Dokumentasi
+
+- **PRD:** [`docs/PRD.md`](docs/PRD.md) — fitur, hak akses, skema data, kriteria selesai, pemetaan bukti.
+- **Diagram:** [`docs/diagram.md`](docs/diagram.md) — arsitektur, ERD, sitemap, alur role dan CRUD.
+- **Pustaka:** [`docs/libraries.txt`](docs/libraries.txt).
+- **Panduan agen:** [`AGENTS.md`](AGENTS.md).
+- **Prompt:** `docs/prompt-desain.md` dan `docs/prompts/`.
+
+## Status Pengerjaan UAS
+
+- [x] Tugas 1 — PRD (`docs/PRD.md`)
+- [x] Tugas 2 — `AGENTS.md` dan prompt desain (`docs/prompt-desain.md`)
+- [ ] Tugas 3–5 — akun Stitch, desain + 2 revisi, API key (screenshot)
+- [ ] Tugas 6 — MCP Stitch → `design/`
+- [ ] Tugas 7 — OpenCode + proyek Laravel 13 + repo GitHub
+- [ ] Tugas 8 — frontend publik (Blade + Tailwind + Alpine)
+- [ ] Tugas 9 — backend, role, CRUD, modul khusus, 9 feature test lulus
+- [ ] Tugas 10–11 — Supabase, migrasi PostgreSQL, Supabase Storage, Data API nonaktif
+- [ ] Tugas 12 — deploy Vercel + uji fitur online
+- [ ] Laporan PDF dan video demo YouTube 5–8 menit

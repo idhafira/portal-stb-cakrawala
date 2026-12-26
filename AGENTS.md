@@ -51,6 +51,7 @@ npm run build
 
 ```text
 portal-uas/
+├─ README.md
 ├─ AGENTS.md
 ├─ app/
 ├─ database/
@@ -59,8 +60,12 @@ portal-uas/
 ├─ tests/
 ├─ design/                      # hasil ekspor MCP Stitch
 └─ docs/
-   ├─ PRD.md
+   ├─ PRD.md                    # Product Requirements Document
+   ├─ diagram.md                # arsitektur, ERD, sitemap, alur akses
+   ├─ libraries.txt             # daftar pustaka
    ├─ prompt-desain.md
+   ├─ hasil-test.txt            # output `php artisan test`
+   ├─ stitch-mcp-output.txt     # output perintah MCP Stitch
    ├─ prompts/
    │  ├─ frontend.md
    │  ├─ backend.md
@@ -177,12 +182,14 @@ Sebuah task selesai bila: kode berjalan, `php artisan test` lulus, tampilan rapi
 |---|---|
 | 1 | `docs/PRD.md` |
 | 2 | `AGENTS.md`, `docs/prompt-desain.md` |
-| 3–3 | Screenshot Stitch di `docs/screenshots/stitch/` |
-| 4 | Screenshot revisi + daftar revisi di `docs/screenshots/revisi/` |
-| 5 | Screenshot API key Stitch tersamarkan |
-| 6 | Output MCP + isi folder `design/` |
+| 3 | Screenshot halaman proyek Stitch di `docs/screenshots/stitch/` |
+| 4 | Screenshot semua halaman + daftar revisi di `docs/screenshots/revisi/` |
+| 5 | Screenshot API key Stitch tersamarkan di `docs/screenshots/stitch/` |
+| 6 | `docs/stitch-mcp-output.txt` + isi folder `design/` |
 | 7 | Output `opencode --version` + repo Git |
 | 8 | `docs/prompts/frontend.md`, screenshot 1366 dan 360 |
 | 9 | `docs/prompts/backend.md`, `docs/hasil-test.txt` |
-| 10–11 | Screenshot Supabase, hasil migrate di Table Editor, gambar di Storage |
-| 12 | URL Vercel, screenshot aplikasi online |
+| 10–11 | Screenshot dashboard/Table Editor/Storage Supabase di `docs/screenshots/supabase/`, hasil `migrate --seed` |
+| 12 | URL Vercel, screenshot aplikasi online di `docs/screenshots/vercel/` |
+| Laporan & video | `Laporan_UAS_WEB_Muhammad_Idhafi_Ramadhan_C050425010.pdf`, video YouTube 5–8 menit |
+| Bukti tambahan Bagian D | `docs/diagram.md` (rangkaian), `docs/libraries.txt` (pustaka), `README.md` |
