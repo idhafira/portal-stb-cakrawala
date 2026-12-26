@@ -38,8 +38,8 @@ Setiap langkah berisi **satu blok prompt** yang tinggal di-copy, lalu catatan sc
 | 4 | **Prompt 3** | Profil, Program Studi, Fasilitas | `stitch/08-profil.png`, `09-program-studi.png`, `10-fasilitas.png` |
 | 5 | **Prompt 4** | Inkubator Bisnis (daftar + detail startup) — modul khusus | `stitch/11-inkubator-list.png`, `12-startup-detail.png` |
 | 6 | **Prompt 5** | Panel admin: login, dashboard, CRUD, form startup + repeater produk, pengguna | `stitch/13-login-admin.png`, `14-dashboard-admin.png`, `15-crud-berita-list.png`, `16-crud-berita-form.png`, `17-form-startup-produk.png`, `18-admin-pengguna.png` |
-| 7 | **Prompt 6** | **Revisi wajib 1** — konsistensi visual | `revisi/revisi-1-sebelum.png`, `revisi-1-sesudah.png` |
-| 8 | **Prompt 7** | **Revisi wajib 2** — mobile 360 px & Inkubator | `revisi/revisi-2-sebelum.png`, `revisi-2-sesudah.png` |
+| 7 | **Prompt 6** | **Revisi wajib 1** — konsistensi visual (desktop 1366) | `revisi/revisi-1-sebelum-beranda.png`, `revisi-1-sesudah-beranda.png`, `revisi-1-sebelum-inkubator.png`, `revisi-1-sesudah-inkubator.png` |
+| 8 | **Prompt 7** | **Revisi wajib 2** — mobile 360 px & Inkubator | `revisi/revisi-2-sebelum-beranda-mobile.png`, `revisi-2-sesudah-beranda-mobile.png`, `revisi-2-sebelum-inkubator-mobile.png`, `revisi-2-sesudah-inkubator-mobile.png`, `revisi-2-sebelum-startup-detail-mobile.png`, `revisi-2-sesudah-startup-detail-mobile.png` |
 | 9 | — | Panen bukti: daftar proyek, API key tersamar, ekspor MCP | `stitch/19-daftar-proyek.png`, `stitch/20-api-key-tersamar.png` |
 
 ---
@@ -282,7 +282,15 @@ MOBILE 360px: single column forms, tables scroll horizontally inside a wrapper, 
 
 ## Langkah 7 — Prompt 6: Revisi Wajib 1 — Konsistensi Visual
 
-**Sebelum revisi:** ambil screenshot kondisi saat ini (beranda desktop + daftar Inkubator) → `docs/screenshots/revisi/revisi-1-sebelum.png`.
+**Sebelum mengirim Prompt 6**, ambil screenshot kondisi saat ini (desktop 1366 px) untuk layar berikut:
+
+| Layar (desktop 1366 px) | Sebelum | Sesudah |
+|---|---|---|
+| Beranda — wajib | `revisi/revisi-1-sebelum-beranda.png` | `revisi/revisi-1-sesudah-beranda.png` |
+| Inkubator daftar — wajib | `revisi/revisi-1-sebelum-inkubator.png` | `revisi/revisi-1-sesudah-inkubator.png` |
+| Dashboard admin — disarankan | `revisi/revisi-1-sebelum-admin.png` | `revisi/revisi-1-sesudah-admin.png` |
+
+Ambil kolom **Sebelum** dulu → kirim Prompt 6 → tunggu selesai → ambil kolom **Sesudah** untuk layar yang sama. Jika terlanjur mengirim revisi tanpa screenshot "sebelum", salin screenshot lama di `stitch/` yang diambil sebelum revisi (mis. `stitch/02-beranda-desktop.png` → `revisi/revisi-1-sebelum-beranda.png`); jangan mengarang hasil.
 
 Tempel:
 
@@ -297,13 +305,22 @@ Review the current STB Cakrawala designs and revise them for visual consistency 
 Return the updated screens and summarize the changes.
 ```
 
-**Bukti (Tugas 4):** screenshot sesudah revisi → `docs/screenshots/revisi/revisi-1-sesudah.png`. Catat perubahan di Langkah 9.
+**Bukti (Tugas 4):** screenshot sesudah revisi → `revisi/revisi-1-sesudah-beranda.png` dan `revisi/revisi-1-sesudah-inkubator.png` (tambah `-sesudah-admin.png` bila diambil). Catat perubahan di Langkah 9.
 
 ---
 
 ## Langkah 8 — Prompt 7: Revisi Wajib 2 — Mobile 360 px dan Inkubator
 
-**Sebelum revisi:** screenshot kondisi setelah revisi 1 (mobile beranda + halaman Inkubator) → `docs/screenshots/revisi/revisi-2-sebelum.png`.
+**Sebelum mengirim Prompt 7**, ambil screenshot versi mobile 360 px dari kondisi setelah revisi 1:
+
+| Layar (mobile 360 px) | Sebelum | Sesudah |
+|---|---|---|
+| Beranda — wajib | `revisi/revisi-2-sebelum-beranda-mobile.png` | `revisi/revisi-2-sesudah-beranda-mobile.png` |
+| Inkubator daftar — wajib | `revisi/revisi-2-sebelum-inkubator-mobile.png` | `revisi/revisi-2-sesudah-inkubator-mobile.png` |
+| Detail startup Kopi Loka — wajib | `revisi/revisi-2-sebelum-startup-detail-mobile.png` | `revisi/revisi-2-sesudah-startup-detail-mobile.png` |
+| Admin (drawer + form startup) — disarankan | `revisi/revisi-2-sebelum-admin-mobile.png` | `revisi/revisi-2-sesudah-admin-mobile.png` |
+
+Ambil kolom **Sebelum** dulu → kirim Prompt 7 → tunggu selesai → ambil kolom **Sesudah** untuk layar yang sama.
 
 Tempel:
 
@@ -317,7 +334,7 @@ Review and revise the mobile 360px versions and the Inkubator module pages.
 Return the updated screens and summarize the changes.
 ```
 
-**Bukti (Tugas 4):** screenshot sesudah revisi → `docs/screenshots/revisi/revisi-2-sesudah.png`. Catat perubahan di Langkah 9.
+**Bukti (Tugas 4):** screenshot sesudah revisi → `revisi/revisi-2-sesudah-beranda-mobile.png`, `revisi/revisi-2-sesudah-inkubator-mobile.png`, `revisi/revisi-2-sesudah-startup-detail-mobile.png` (tambah `-sesudah-admin-mobile.png` bila diambil). Catat perubahan di Langkah 9.
 
 ---
 
@@ -336,15 +353,18 @@ Isi tabel ini setelah revisi dijalankan di Stitch (jangan dikarang; isi sesuai y
 
 | Revisi | Tanggal | Layar yang diubah | Ringkasan perubahan | Bukti |
 |---|---|---|---|---|
-| 1 | | | | `revisi/revisi-1-sebelum.png`, `revisi/revisi-1-sesudah.png` |
-| 2 | | | | `revisi/revisi-2-sebelum.png`, `revisi/revisi-2-sesudah.png` |
+| 1 | | | | `revisi/revisi-1-sebelum-beranda.png`, `revisi-1-sesudah-beranda.png`, `revisi-1-sebelum-inkubator.png`, `revisi-1-sesudah-inkubator.png` |
+| 2 | | | | `revisi/revisi-2-sebelum-beranda-mobile.png`, `revisi-2-sesudah-beranda-mobile.png`, `revisi-2-sebelum-inkubator-mobile.png`, `revisi-2-sesudah-inkubator-mobile.png`, `revisi-2-sebelum-startup-detail-mobile.png`, `revisi-2-sesudah-startup-detail-mobile.png` |
 
 ### Checklist Bukti Desain
 
 - [ ] `stitch/01-proyek-baru.png` — halaman proyek Stitch (Tugas 3)
 - [ ] `stitch/02`–`18` — semua layar publik, modul Inkubator, dan admin (Tugas 4)
-- [ ] `revisi/revisi-1-sebelum.png` dan `revisi-1-sesudah.png` (Tugas 4)
-- [ ] `revisi/revisi-2-sebelum.png` dan `revisi-2-sesudah.png` (Tugas 4)
+- [ ] Revisi 1, beranda: `revisi/revisi-1-sebelum-beranda.png` dan `revisi-1-sesudah-beranda.png` (Tugas 4)
+- [ ] Revisi 1, Inkubator daftar: `revisi/revisi-1-sebelum-inkubator.png` dan `revisi-1-sesudah-inkubator.png` (Tugas 4)
+- [ ] Revisi 2, beranda mobile: `revisi/revisi-2-sebelum-beranda-mobile.png` dan `revisi-2-sesudah-beranda-mobile.png` (Tugas 4)
+- [ ] Revisi 2, Inkubator mobile: `revisi/revisi-2-sebelum-inkubator-mobile.png` dan `revisi-2-sesudah-inkubator-mobile.png` (Tugas 4)
+- [ ] Revisi 2, detail startup mobile: `revisi/revisi-2-sebelum-startup-detail-mobile.png` dan `revisi-2-sesudah-startup-detail-mobile.png` (Tugas 4)
 - [ ] `stitch/20-api-key-tersamar.png` — API key Stitch disamarkan (Tugas 5)
 - [ ] `docs/stitch-mcp-output.txt` + isi folder `design/` (Tugas 6)
 - [ ] Tabel Daftar Revisi di atas sudah diisi
