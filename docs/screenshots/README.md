@@ -58,6 +58,15 @@ Semua file di folder ini adalah salinan yang sudah dinamai ulang dari folder ars
 
 Daftar perubahan tiap revisi ada di tabel **Daftar Revisi dan Bukti** pada `docs/prompt-desain.md`.
 
+## `github/` — bukti Tugas 7 (repositori Git)
+
+Tautan: https://github.com/idhafira/portal-stb-cakrawala (repo **Public**, branch `main`)
+
+| File | Isi |
+|---|---|
+| `01-repo-beranda.png` | Halaman utama repo: badge Public, branch `main`, struktur Laravel 13 (`app/`, `bootstrap/`, `config/`, `database/`, `public/`, `resources/`, `routes/`, `tests/`) + `docs/` + `design/` + `.env.example` |
+| `02-riwayat-commit.png` | Halaman Commits branch `main`: commit `docs: tambahkan tautan repositori GitHub di README`, `chore: inisialisasi proyek Laravel 13 dan bukti opencode --version`, dan commit desain/MCP sebelumnya |
+
 ## Folder yang masih menunggu aplikasi berjalan
 
 | Folder | Isi yang direncanakan |
