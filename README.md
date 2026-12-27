@@ -8,7 +8,7 @@ Portal institusi perguruan tinggi fiktif dengan modul **Inkubator Bisnis Mahasis
 | **NIM** | C050425010 |
 | **Kelas / absen** | WEB 3B / 5 |
 | **Mata kuliah** | Pemrograman Berbasis Web — UAS berbasis project |
-| **Institusi (fiktif)** | Sekolah Tinggi Bisnis Cakrawala, Bandung |
+| **Institusi (fiktif)** | Politeknik Negeri Banjarmasin |
 | **Modul khusus** | Inkubator Bisnis Mahasiswa dan Produk (`startups`, `startup_products`) |
 
 ## Tautan Penting
@@ -16,7 +16,7 @@ Portal institusi perguruan tinggi fiktif dengan modul **Inkubator Bisnis Mahasis
 | Kebutuhan | Tautan | Status |
 |---|---|---|
 | Aplikasi online (Vercel) | _diisi setelah deploy_ | Belum |
-| Repositori GitHub | _diisi setelah push_ | Belum |
+| Repositori GitHub | https://github.com/idhafira/portal-stb-cakrawala | Aktif |
 | Video demo YouTube (5–8 menit, unlisted/public) | _diisi setelah rekam_ | Belum |
 | Laporan praktikum PDF | `Laporan_UAS_WEB_Muhammad_Idhafi_Ramadhan_C050425010.pdf` | Belum |
 | Akun admin uji | dikirim terpisah ke dosen (bukan di repositori ini) | — |
