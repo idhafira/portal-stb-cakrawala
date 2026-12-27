@@ -1,0 +1,105 @@
+<!-- Design System Component: Button (Actions) -->
+
+<!-- Variant: Primary -->
+<div class="flex flex-wrap items-center gap-6 bg-surface-card p-6 rounded-card border border-border-subtle">
+      <div class="flex flex-col items-start gap-2">
+        <span class="font-label text-label-sm text-text-secondary">Default</span>
+        <!-- COMPONENT: button-primary -->
+        <button
+          data-component-id="button-primary"
+          data-component-type="button"
+          data-component-variant="primary"
+          type="button"
+          class="inline-flex items-center justify-center gap-2 bg-gold-primary text-on-gold-primary hover:bg-gold-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy-primary focus-visible:ring-offset-2 px-6 py-3 rounded-button transition-colors duration-state-change ease-state-change cursor-pointer"
+        >
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Daftar Sekarang</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col items-start gap-2">
+        <span class="font-label text-label-sm text-text-secondary">Navy Primary</span>
+        <!-- COMPONENT: button-secondary -->
+        <button
+          data-component-id="button-secondary"
+          data-component-type="button"
+          data-component-variant="secondary"
+          type="button"
+          class="inline-flex items-center justify-center gap-2 bg-navy-primary text-on-navy-primary hover:bg-navy-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-primary focus-visible:ring-offset-2 px-6 py-3 rounded-button transition-colors duration-state-change ease-state-change cursor-pointer"
+        >
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Daftar Sekarang</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col items-start gap-2">
+        <span class="font-label text-label-sm text-text-secondary">Outline Light</span>
+        <!-- COMPONENT: button-tertiary -->
+        <button
+          data-component-id="button-tertiary"
+          data-component-type="button"
+          data-component-variant="tertiary"
+          type="button"
+          class="inline-flex items-center justify-center gap-2 bg-transparent text-navy-primary border border-navy-primary/30 hover:bg-navy-primary/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy-primary px-6 py-3 rounded-button transition-colors duration-state-change ease-state-change cursor-pointer"
+        >
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Hubungi Kami</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col items-start gap-2">
+        <span class="font-label text-label-sm text-text-secondary">Disabled</span>
+        <!-- COMPONENT: button-primary-disabled -->
+        <button
+          data-component-id="button-primary-disabled"
+          data-component-type="button"
+          data-component-variant="primary"
+          type="button"
+          disabled
+          class="inline-flex items-center justify-center gap-2 bg-gold-primary/50 text-on-gold-primary/60 px-6 py-3 rounded-button cursor-not-allowed"
+        >
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Tutup</span>
+        </button>
+      </div>
+    </div>
+
+<!-- Variant: On Navy -->
+<div class="flex flex-wrap items-center gap-6 bg-navy-primary p-6 rounded-card">
+      <!-- COMPONENT: button-on-navy -->
+      <button
+        data-component-id="button-on-navy"
+        data-component-type="button"
+        data-component-variant="secondary"
+        type="button"
+        class="inline-flex items-center justify-center gap-2 bg-transparent text-on-navy-primary border border-on-navy-primary/40 hover:bg-on-navy-primary/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-light px-6 py-3 rounded-button transition-colors duration-state-change ease-state-change cursor-pointer"
+      >
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Lihat Startup Mahasiswa</span>
+      </button>
+    </div>
+
+<!-- Variant: Icon -->
+<div class="flex flex-wrap items-center gap-4 bg-surface-card p-6 rounded-card border border-border-subtle">
+      <!-- COMPONENT: button-icon -->
+      <button
+        data-component-id="button-icon"
+        data-component-type="button"
+        data-component-variant="icon"
+        type="button"
+        aria-label="Buka menu navigasi"
+        class="inline-flex items-center justify-center w-10 h-10 rounded-button text-navy-primary hover:bg-surface-page focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy-primary transition-colors duration-state-change ease-state-change cursor-pointer"
+      >
+        <span class="material-symbols-outlined text-[24px]" aria-hidden="true">menu</span>
+      </button>
+    </div>
+
+<!-- Variant: With Icon -->
+<div class="flex flex-wrap items-center gap-4 bg-surface-card p-6 rounded-card border border-border-subtle">
+      <!-- COMPONENT: button-with-icon -->
+      <button
+        data-component-id="button-with-icon"
+        data-component-type="button"
+        data-component-variant="with-icon"
+        type="button"
+        class="inline-flex items-center justify-center gap-2 bg-gold-primary text-on-gold-primary hover:bg-gold-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy-primary px-6 py-3 rounded-button transition-colors duration-state-change ease-state-change cursor-pointer"
+      >
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">school</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Jelajahi Program Studi</span>
+      </button>
+    </div>

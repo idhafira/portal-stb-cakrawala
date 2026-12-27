@@ -1,0 +1,185 @@
+<!DOCTYPE html><html lang="id"><head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masuk ke Panel Admin — STB Cakrawala</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="33b54da502ea4670===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy-dark': '#081A33',
+        'on-navy-dark': '#FFFFFF',
+        'navy-primary': '#0D2A4D',
+        'on-navy-primary': '#FFFFFF',
+        'navy-medium': '#143A66',
+        'on-navy-medium': '#FFFFFF',
+        'gold-primary': '#C9A227',
+        'on-gold-primary': '#081A33',
+        'gold-light': '#E2B94B',
+        'gold-soft': '#FBF3DC',
+        'on-gold-soft': '#081A33',
+        'surface-page': '#F7F9FC',
+        'on-surface-page': '#0F172A',
+        'surface-card': '#FFFFFF',
+        'on-surface-card': '#0F172A',
+        'text-primary': '#0F172A',
+        'text-secondary': '#334155',
+        'border-subtle': '#E2E8F0',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-soft': '#DCFCE7',
+        'on-success-soft': '#15803D',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'button': '12px',
+        'card': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-desktop': '80px',
+        'section-mobile': '56px',
+        'page-margin-desktop': '24px',
+        'page-margin-mobile': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.02em', fontWeight: '800' }],
+        'display-lg-mobile': ['34px', { lineHeight: '42px', letterSpacing: '-0.02em', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.015em', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.015em', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.01em', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', fontWeight: '400' }],
+        'body-lg-mobile': ['15px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.04em', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+ <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+ <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface-page text-text-primary font-body antialiased min-h-screen flex flex-col">
+ <main class="min-h-screen flex flex-col">
+    <!-- Compact Navy Top Banner -->
+ <section class="bg-gradient-to-br from-navy-primary to-navy-dark text-on-navy-dark relative overflow-hidden px-page-margin-mobile py-8 flex flex-col gap-5">
+      <div aria-hidden="true" class="pointer-events-none absolute -top-16 -right-16 w-48 h-48 rounded-full border border-on-navy-dark/10"></div>
+ <div class="relative z-10 flex items-center gap-3">
+ <div class="w-10 h-10 rounded-button bg-navy-medium border border-gold-primary/40 flex items-center justify-center shrink-0">
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-gold-primary">C</span>
+        </div>
+ <div class="flex flex-col">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-navy-dark leading-tight">STB Cakrawala</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-navy-dark/75">Sekolah Tinggi Bisnis</span>
+        </div>
+      </div>
+
+ <div class="relative z-10 flex flex-col gap-1.5">
+        <h1 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-navy-dark text-balance">Kelola Konten STB Cakrawala</h1>
+ <p data-design-text-token="body-lg-mobile" class="font-body text-body-lg-mobile text-on-navy-dark/80 text-pretty">
+          Portal administrasi berita, pengumuman, dan inkubator bisnis.
+        </p>
+      </div>
+    </section>
+
+    <!-- Form Below -->
+ <section class="flex-1 px-page-margin-mobile py-6 flex flex-col justify-start">
+ <div data-component-id="card-elevated" data-component-type="card" class="w-full bg-surface-card rounded-card border border-border-subtle shadow-sm shadow-navy-primary/5 p-6 flex flex-col gap-5">
+ <div class="flex flex-col gap-1">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy-primary">Masuk ke Panel Admin</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-text-secondary">Gunakan akun yang diberikan admin.</p>
+        </div>
+
+ <form class="flex flex-col gap-4" onsubmit="return false;">
+ <div class="flex flex-col gap-1.5">
+            <label for="mobile-email" data-design-text-token="label-md" class="font-label text-label-md text-text-primary">Email</label>
+ <div class="relative">
+              <span class="material-symbols-outlined text-[20px] text-text-secondary absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none">mail</span>
+ <input id="mobile-email" type="email" value="editor@stbcakrawala.test" placeholder="nama@stbcakrawala.ac.id" class="w-full min-h-[44px] pl-11 pr-4 py-2.5 rounded-button border border-border-subtle bg-surface-card font-body text-body-md text-text-primary focus:border-navy-primary focus:ring-2 focus:ring-navy-primary/20">
+            </div>
+          </div>
+
+ <div class="flex flex-col gap-1.5">
+            <label for="mobile-password" data-design-text-token="label-md" class="font-label text-label-md text-text-primary">Password</label>
+ <div class="relative">
+              <span class="material-symbols-outlined text-[20px] text-text-secondary absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none">lock</span>
+ <input id="mobile-password" type="password" value="••••••••••" placeholder="Masukkan password" class="w-full min-h-[44px] pl-11 pr-12 py-2.5 rounded-button border border-error bg-surface-card font-body text-body-md text-text-primary focus:border-error focus:ring-2 focus:ring-error/20">
+ <button type="button" id="toggle-mobile-password" aria-label="Tampilkan atau sembunyikan password" class="w-11 h-11 flex items-center justify-center rounded-button absolute right-1 top-1/2 -translate-y-1/2 text-text-secondary hover:text-navy-primary">
+                <span id="toggle-mobile-icon" class="material-symbols-outlined text-[20px]">visibility</span>
+              </button>
+            </div>
+ <div class="flex items-center gap-1.5 text-error">
+              <span class="material-symbols-outlined text-[16px]">error</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Email atau password salah.</span>
+            </div>
+          </div>
+
+ <label class="min-h-[44px] inline-flex items-center gap-2.5 cursor-pointer">
+ <input type="checkbox" checked class="w-5 h-5 rounded-sm border-border-subtle text-navy-primary focus:ring-navy-primary/30">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-text-secondary">Ingat saya</span>
+          </label>
+
+ <button type="submit" data-component-id="button-primary" data-component-type="button" class="w-full min-h-[44px] py-3 px-6 rounded-button bg-gold-primary hover:bg-gold-light text-on-gold-primary font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Masuk</span>
+          </button>
+
+          <p data-design-text-token="body-md" class="font-body text-body-md text-text-secondary text-center">Khusus admin dan editor.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('toggle-mobile-password');
+      var input = document.getElementById('mobile-password');
+      var icon = document.getElementById('toggle-mobile-icon');
+      if (btn && input && icon) {
+        btn.addEventListener('click', function () {
+          var isPwd = input.type === 'password';
+          input.type = isPwd ? 'text' : 'password';
+          icon.textContent = isPwd ? 'visibility_off' : 'visibility';
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

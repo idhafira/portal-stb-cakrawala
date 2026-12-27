@@ -1,0 +1,82 @@
+<!-- Design System Component: Card (Containment) -->
+
+<!-- Variant: Elevated -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- COMPONENT: card-elevated -->
+      <article
+        data-component-id="card-elevated"
+        data-component-type="card"
+        data-component-variant="elevated"
+        class="bg-surface-card text-on-surface-card rounded-card border border-border-subtle shadow-[0_10px_30px_-10px_rgba(8,26,51,0.08)] overflow-hidden flex flex-col"
+      >
+        <div class="aspect-[16/10] w-full bg-navy-primary/10 overflow-hidden">
+          <div class="w-full h-full bg-navy-medium/20 flex items-center justify-center text-navy-primary">
+            <span class="material-symbols-outlined text-[40px]" aria-hidden="true">image</span>
+          </div>
+        </div>
+        <div class="p-6 flex flex-col flex-1 gap-3">
+          <header class="flex flex-col gap-2">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Kampus · 14 Okt 2026</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy-primary">STB Cakrawala Resmikan Ruang Inkubator Baru</h3>
+          </header>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-text-secondary flex-1">
+            Fasilitas kolaborasi modern ini dirancang untuk mendukung pertumbuhan startup mahasiswa lintas program studi.
+          </p>
+          <footer class="pt-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-navy-primary inline-flex items-center gap-1">Baca selengkapnya →</span>
+          </footer>
+        </div>
+      </article>
+    </div>
+
+<!-- Variant: Action -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- COMPONENT: card-action -->
+      <article
+        data-component-id="card-action"
+        data-component-type="card"
+        data-component-variant="action"
+        class="group bg-surface-card text-on-surface-card rounded-card border border-border-subtle shadow-[0_10px_30px_-10px_rgba(8,26,51,0.06)] p-6 flex flex-col gap-4 relative overflow-hidden transition-shadow duration-state-change hover:shadow-[0_16px_36px_-12px_rgba(8,26,51,0.12)]"
+      >
+        <div class="absolute top-0 left-0 right-0 h-1 bg-gold-primary opacity-0 group-hover:opacity-100 transition-opacity duration-state-change"></div>
+        <header class="flex items-start justify-between gap-4">
+          <div class="w-12 h-12 rounded-button bg-gold-soft text-navy-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">monitoring</span>
+          </div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm bg-gold-soft text-on-gold-soft px-3 py-1 rounded-full">Baik Sekali</span>
+        </header>
+        <div class="flex flex-col gap-2 flex-1">
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy-primary">S1 Manajemen</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-text-secondary">
+            Membekali mahasiswa dengan strategi bisnis, kepemimpinan operasional, dan tata kelola perusahaan modern.
+          </p>
+        </div>
+        <footer>
+          <a href="#program" data-design-text-token="label-md" class="font-label text-label-md text-navy-primary hover:text-gold-primary transition-colors duration-state-change inline-flex items-center gap-1">Pelajari Program →</a>
+        </footer>
+      </article>
+    </div>
+
+<!-- Variant: Interactive -->
+<div class="flex flex-col gap-4 max-w-2xl">
+      <!-- COMPONENT: card-interactive -->
+      <a
+        href="#pengumuman"
+        data-component-id="card-interactive"
+        data-component-type="card"
+        data-component-variant="interactive"
+        class="bg-surface-card text-on-surface-card rounded-card border border-border-subtle p-4 flex items-center gap-4 hover:border-gold-primary/60 hover:shadow-[0_10px_30px_-10px_rgba(8,26,51,0.08)] transition-all duration-state-change"
+      >
+        <div class="w-14 h-14 rounded-button bg-gold-soft text-on-gold-soft flex flex-col items-center justify-center shrink-0">
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm leading-none">18</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Okt</span>
+        </div>
+        <div class="flex-1 min-w-0">
+          <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-navy-primary">Jadwal Ujian Tengah Semester Ganjil</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-text-secondary">
+            Pelaksanaan ujian berlangsung serentak di seluruh program studi mulai pukul 08.00 WIB.
+          </p>
+        </div>
+        <span class="material-symbols-outlined text-navy-primary shrink-0" aria-hidden="true">chevron_right</span>
+      </a>
+    </div>

@@ -366,7 +366,9 @@ Isi tabel ini setelah revisi dijalankan di Stitch (jangan dikarang; isi sesuai y
 - [x] Revisi 2, Inkubator mobile: `revisi/revisi-2-sebelum-inkubator-mobile.png` dan `revisi-2-sesudah-inkubator-mobile.png` (Tugas 4)
 - [x] Revisi 2, detail startup mobile: `revisi/revisi-2-sebelum-startup-detail-mobile.png` dan `revisi-2-sesudah-startup-detail-mobile.png` (Tugas 4)
 - [x] `stitch/20-api-key-tersamar.png` — API key Stitch disamarkan (Tugas 5)
-- [ ] `stitch/19-daftar-proyek.png` — halaman daftar proyek Stitch (Tugas 4)
-- [ ] `docs/stitch-mcp-output.txt` + isi folder `design/` (Tugas 6)
+- [x] `stitch/21-mcp-setup-tersamar.png` — screenshot Setup MCP Stitch (nilai API key disamarkan)
+- [ ] `stitch/19-daftar-proyek.png` — halaman daftar proyek Stitch (Tugas 4; pelengkap)
+- [x] `docs/stitch-mcp-output.txt` — output tool MCP `list_projects` (Tugas 6)
+- [x] Isi folder `design/` — ekspor MCP: 16 HTML desktop, 16 HTML mobile, `design-system.json`, `components/`, `DESIGN.md`, `project.json`, `README.md` (Tugas 6)
 - [x] Tabel Daftar Revisi di atas sudah diisi
 - [x] Bukti tambahan: `stitch/mobile/` (16 layar mobile final), `stitch/proses/` (7 screenshot proses dari `SS.docx`), `revisi/revisi-1-*-admin.png` (form startup desktop), dan `revisi/revisi-2-*-admin-mobile.png` (form startup + drawer mobile)

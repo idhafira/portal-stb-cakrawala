@@ -1,0 +1,326 @@
+<!DOCTYPE html><html lang="id"><head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelola Pengguna — Panel Admin STB Cakrawala</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="33b54da502ea4670===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy-dark': '#081A33',
+        'on-navy-dark': '#FFFFFF',
+        'navy-primary': '#0D2A4D',
+        'on-navy-primary': '#FFFFFF',
+        'navy-medium': '#143A66',
+        'on-navy-medium': '#FFFFFF',
+        'gold-primary': '#C9A227',
+        'on-gold-primary': '#081A33',
+        'gold-light': '#E2B94B',
+        'gold-soft': '#FBF3DC',
+        'on-gold-soft': '#081A33',
+        'surface-page': '#F7F9FC',
+        'on-surface-page': '#0F172A',
+        'surface-card': '#FFFFFF',
+        'on-surface-card': '#0F172A',
+        'text-primary': '#0F172A',
+        'text-secondary': '#334155',
+        'border-subtle': '#E2E8F0',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-soft': '#DCFCE7',
+        'on-success-soft': '#15803D',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'button': '12px',
+        'card': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-desktop': '80px',
+        'section-mobile': '56px',
+        'page-margin-desktop': '24px',
+        'page-margin-mobile': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.02em', fontWeight: '800' }],
+        'display-lg-mobile': ['34px', { lineHeight: '42px', letterSpacing: '-0.02em', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.015em', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.015em', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.01em', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', fontWeight: '400' }],
+        'body-lg-mobile': ['15px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.04em', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+ <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+ <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface-page text-text-primary font-body antialiased min-h-screen flex">
+  <!-- LEFT SIDEBAR -->
+ <aside class="hidden lg:flex w-[260px] shrink-0 bg-navy-dark text-on-navy-dark min-h-screen flex-col justify-between border-r border-navy-medium">
+ <div class="flex flex-col">
+ <div class="h-20 px-6 flex items-center gap-3 border-b border-navy-medium/60">
+ <div class="w-10 h-10 rounded-button bg-navy-primary border border-gold-primary/40 flex items-center justify-center shrink-0">
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-gold-primary">C</span>
+        </div>
+ <div class="flex flex-col">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-navy-dark leading-tight">STB Cakrawala</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-navy-dark/70">Panel Admin</span>
+        </div>
+      </div>
+
+ <nav aria-label="Menu Admin" class="p-4 flex flex-col gap-1.5">
+ <a href="#dashboard" class="flex items-center gap-3 px-3.5 py-2.5 rounded-button text-on-navy-dark/75 hover:bg-navy-primary hover:text-on-navy-dark transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">dashboard</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Dashboard</span>
+        </a>
+ <a href="#berita" class="flex items-center gap-3 px-3.5 py-2.5 rounded-button text-on-navy-dark/75 hover:bg-navy-primary hover:text-on-navy-dark transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">article</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Berita</span>
+        </a>
+ <a href="#pengumuman" class="flex items-center gap-3 px-3.5 py-2.5 rounded-button text-on-navy-dark/75 hover:bg-navy-primary hover:text-on-navy-dark transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">campaign</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Pengumuman</span>
+        </a>
+ <a href="#inkubator" class="flex items-center gap-3 px-3.5 py-2.5 rounded-button text-on-navy-dark/75 hover:bg-navy-primary hover:text-on-navy-dark transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">rocket_launch</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Inkubator</span>
+        </a>
+ <a href="#program-studi" class="flex items-center gap-3 px-3.5 py-2.5 rounded-button text-on-navy-dark/75 hover:bg-navy-primary hover:text-on-navy-dark transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">school</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Program Studi</span>
+        </a>
+ <a href="#fasilitas" class="flex items-center gap-3 px-3.5 py-2.5 rounded-button text-on-navy-dark/75 hover:bg-navy-primary hover:text-on-navy-dark transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">apartment</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Fasilitas</span>
+        </a>
+ <a href="#pengguna" class="flex items-center gap-3 px-3.5 py-2.5 rounded-button bg-navy-medium text-on-navy-dark relative">
+          <span aria-hidden="true" class="w-1 h-5 rounded-full bg-gold-primary absolute left-1"></span>
+          <span class="material-symbols-outlined text-[20px] text-gold-primary ml-1">group</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Pengguna</span>
+        </a>
+      </nav>
+    </div>
+
+ <div class="p-4 border-t border-navy-medium/60 flex flex-col gap-3">
+ <div class="flex items-center gap-3">
+ <div class="w-10 h-10 rounded-full bg-navy-medium flex items-center justify-center shrink-0">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-gold-primary">AS</span>
+        </div>
+ <div class="min-w-0 flex flex-col gap-0.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-navy-dark truncate">Admin STB Cakrawala</span>
+          <span data-design-text-token="label-sm" class="self-start inline-flex items-center px-2 py-0.5 rounded-full bg-gold-primary text-on-gold-primary font-label text-label-sm">Admin</span>
+        </div>
+      </div>
+ <a href="#keluar" class="flex items-center gap-2 px-3 py-2 rounded-button text-on-navy-dark/75 hover:bg-navy-primary hover:text-on-navy-dark transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[18px]">logout</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">Keluar</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- MAIN AREA -->
+ <div class="flex-1 min-w-0 flex flex-col">
+ <header class="h-20 bg-surface-card border-b border-border-subtle px-page-margin-desktop flex items-center justify-between gap-4 sticky top-0 z-30">
+ <div class="flex flex-col">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Admin / Pengguna</span>
+        <h1 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy-primary">Pengguna</h1>
+      </div>
+ <div class="flex items-center gap-3">
+ <div class="w-9 h-9 rounded-full bg-navy-primary text-on-navy-primary flex items-center justify-center">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">AS</span>
+        </div>
+ <div class="flex items-center gap-2">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-text-primary">Admin STB Cakrawala</span>
+          <span data-design-text-token="label-sm" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-navy-primary text-on-navy-primary font-label text-label-sm">Admin</span>
+        </div>
+      </div>
+    </header>
+
+ <main class="flex-1 p-gutter-xl max-w-[1106px] w-full mx-auto flex flex-col gap-gutter-lg">
+      <!-- Info Banner (#FBF3DC) -->
+ <div role="note" class="rounded-card shadow-sm shadow-navy-primary/5 bg-gold-soft border border-gold-primary/30 px-5 py-4 flex items-center gap-3 text-on-gold-soft">
+        <span class="material-symbols-outlined text-[22px] shrink-0">info</span>
+        <span data-design-text-token="body-md" class="font-body text-body-md">Hanya admin yang dapat mengelola pengguna. Editor tidak dapat mengakses halaman ini.</span>
+      </div>
+
+ <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+        <!-- Users Table Card (8 cols) -->
+ <section class="lg:col-span-8 bg-surface-card rounded-card border border-border-subtle shadow-sm shadow-navy-primary/5 p-6 flex flex-col gap-5">
+ <div class="flex flex-wrap items-center justify-between gap-4">
+ <div class="flex items-center gap-3">
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-navy-primary">Pengguna</h2>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-text-secondary tabular-nums">4 pengguna</span>
+            </div>
+ <button type="button" data-component-id="button-primary" data-component-type="button" class="inline-flex items-center gap-2 py-2.5 px-5 rounded-button bg-gold-primary hover:bg-gold-light text-on-gold-primary font-label text-label-md whitespace-nowrap transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]">add</span>
+              <span data-design-text-token="label-md">+ Tambah Pengguna</span>
+            </button>
+          </div>
+
+          <!-- Search Input -->
+ <div class="relative max-w-[380px]">
+            <span class="material-symbols-outlined text-[20px] text-text-secondary absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none">search</span>
+ <input type="search" placeholder="Cari nama atau email..." class="w-full pl-11 pr-4 py-2.5 rounded-button border border-border-subtle bg-surface-card font-body text-body-md text-text-primary focus:border-navy-primary focus:ring-2 focus:ring-navy-primary/20">
+          </div>
+
+          <!-- Table -->
+ <div class="overflow-x-auto">
+ <table class="w-full text-left border-collapse">
+              <thead>
+ <tr class="bg-surface-page text-text-secondary">
+                  <th class="py-3 px-4 rounded-l-DEFAULT font-label text-label-sm uppercase"><span data-design-text-token="label-sm">Nama</span></th>
+                  <th class="py-3 px-4 font-label text-label-sm uppercase"><span data-design-text-token="label-sm">Email</span></th>
+                  <th class="py-3 px-4 font-label text-label-sm uppercase"><span data-design-text-token="label-sm">Role</span></th>
+                  <th class="py-3 px-4 font-label text-label-sm uppercase"><span data-design-text-token="label-sm">Dibuat</span></th>
+                  <th class="py-3 px-4 rounded-r-DEFAULT font-label text-label-sm uppercase text-right"><span data-design-text-token="label-sm">Aksi</span></th>
+                </tr>
+              </thead>
+ <tbody class="divide-y divide-border-subtle">
+                <tr>
+                  <td class="py-3.5 px-4 font-label text-label-md text-navy-primary"><span data-design-text-token="label-md">Admin STB Cakrawala</span></td>
+                  <td class="py-3.5 px-4 font-body text-body-md text-text-secondary"><span data-design-text-token="body-md">admin@stbcakrawala.test</span></td>
+                  <td class="py-3.5 px-4"><span data-design-text-token="label-sm" class="inline-flex items-center px-2.5 py-1 rounded-full bg-navy-primary text-on-navy-primary font-label text-label-sm">Admin</span></td>
+                  <td class="py-3.5 px-4 font-body text-body-md text-text-secondary tabular-nums"><span data-design-text-token="body-md">01 Agu 2026</span></td>
+ <td class="py-3.5 px-4">
+ <div class="flex items-center justify-end gap-2">
+                      <button type="button" aria-label="Edit pengguna" class="w-8 h-8 rounded-button bg-navy-primary text-on-navy-primary flex items-center justify-center"><span class="material-symbols-outlined text-[16px]">edit</span></button>
+                      <button type="button" aria-label="Hapus pengguna" class="w-8 h-8 rounded-button border border-error text-error flex items-center justify-center"><span class="material-symbols-outlined text-[16px]">delete</span></button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="py-3.5 px-4 font-label text-label-md text-navy-primary"><span data-design-text-token="label-md">Editor STB Cakrawala</span></td>
+                  <td class="py-3.5 px-4 font-body text-body-md text-text-secondary"><span data-design-text-token="body-md">editor@stbcakrawala.test</span></td>
+                  <td class="py-3.5 px-4"><span data-design-text-token="label-sm" class="inline-flex items-center px-2.5 py-1 rounded-full bg-gold-soft text-on-gold-soft font-label text-label-sm">Editor</span></td>
+                  <td class="py-3.5 px-4 font-body text-body-md text-text-secondary tabular-nums"><span data-design-text-token="body-md">15 Sep 2026</span></td>
+ <td class="py-3.5 px-4">
+ <div class="flex items-center justify-end gap-2">
+                      <button type="button" aria-label="Edit pengguna" class="w-8 h-8 rounded-button bg-navy-primary text-on-navy-primary flex items-center justify-center"><span class="material-symbols-outlined text-[16px]">edit</span></button>
+                      <button type="button" aria-label="Hapus pengguna" class="w-8 h-8 rounded-button border border-error text-error flex items-center justify-center"><span class="material-symbols-outlined text-[16px]">delete</span></button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="py-3.5 px-4 font-label text-label-md text-navy-primary"><span data-design-text-token="label-md">Rina Kartika</span></td>
+                  <td class="py-3.5 px-4 font-body text-body-md text-text-secondary"><span data-design-text-token="body-md">rina@stbcakrawala.test</span></td>
+                  <td class="py-3.5 px-4"><span data-design-text-token="label-sm" class="inline-flex items-center px-2.5 py-1 rounded-full bg-gold-soft text-on-gold-soft font-label text-label-sm">Editor</span></td>
+                  <td class="py-3.5 px-4 font-body text-body-md text-text-secondary tabular-nums"><span data-design-text-token="body-md">03 Nov 2026</span></td>
+ <td class="py-3.5 px-4">
+ <div class="flex items-center justify-end gap-2">
+                      <button type="button" aria-label="Edit pengguna" class="w-8 h-8 rounded-button bg-navy-primary text-on-navy-primary flex items-center justify-center"><span class="material-symbols-outlined text-[16px]">edit</span></button>
+                      <button type="button" aria-label="Hapus pengguna" class="w-8 h-8 rounded-button border border-error text-error flex items-center justify-center"><span class="material-symbols-outlined text-[16px]">delete</span></button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="py-3.5 px-4 font-label text-label-md text-navy-primary"><span data-design-text-token="label-md">Bagus Santoso</span></td>
+                  <td class="py-3.5 px-4 font-body text-body-md text-text-secondary"><span data-design-text-token="body-md">bagus@stbcakrawala.test</span></td>
+                  <td class="py-3.5 px-4"><span data-design-text-token="label-sm" class="inline-flex items-center px-2.5 py-1 rounded-full bg-gold-soft text-on-gold-soft font-label text-label-sm">Editor</span></td>
+                  <td class="py-3.5 px-4 font-body text-body-md text-text-secondary tabular-nums"><span data-design-text-token="body-md">12 Des 2026</span></td>
+ <td class="py-3.5 px-4">
+ <div class="flex items-center justify-end gap-2">
+                      <button type="button" aria-label="Edit pengguna" class="w-8 h-8 rounded-button bg-navy-primary text-on-navy-primary flex items-center justify-center"><span class="material-symbols-outlined text-[16px]">edit</span></button>
+                      <button type="button" aria-label="Hapus pengguna" class="w-8 h-8 rounded-button border border-error text-error flex items-center justify-center"><span class="material-symbols-outlined text-[16px]">delete</span></button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Pagination -->
+ <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-border-subtle">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-text-secondary tabular-nums">Menampilkan 1–4 dari 4 pengguna</span>
+ <nav aria-label="Paginasi" class="flex flex-wrap items-center gap-2">
+              <span data-design-text-token="label-md" class="px-3 py-1.5 rounded-button border border-border-subtle text-text-secondary font-label text-label-md">Sebelumnya</span>
+              <span data-design-text-token="label-md" class="w-8 h-8 rounded-full bg-navy-primary text-on-navy-primary border-2 border-gold-primary flex items-center justify-center font-label text-label-md tabular-nums">1</span>
+              <span data-design-text-token="label-md" class="px-3 py-1.5 rounded-button border border-border-subtle text-text-secondary font-label text-label-md">Berikutnya</span>
+            </nav>
+          </div>
+        </section>
+
+        <!-- Small Form Panel: Tambah Pengguna (4 cols) -->
+ <aside class="lg:col-span-4 bg-surface-card rounded-card border border-border-subtle shadow-sm shadow-navy-primary/5 p-6 flex flex-col gap-5">
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy-primary border-b border-border-subtle pb-3">Tambah Pengguna</h3>
+ <form class="flex flex-col gap-4" onsubmit="return false;">
+ <div class="flex flex-col gap-1.5">
+              <label for="u-nama" data-design-text-token="label-md" class="font-label text-label-md text-text-primary">Nama</label>
+ <input id="u-nama" type="text" placeholder="Nama lengkap..." class="w-full px-3.5 py-2 rounded-button border border-border-subtle bg-surface-card font-body text-body-md">
+            </div>
+ <div class="flex flex-col gap-1.5">
+              <label for="u-email" data-design-text-token="label-md" class="font-label text-label-md text-text-primary">Email</label>
+ <input id="u-email" type="email" placeholder="nama@stbcakrawala.test" class="w-full px-3.5 py-2 rounded-button border border-border-subtle bg-surface-card font-body text-body-md">
+            </div>
+ <div class="flex flex-col gap-1.5">
+              <label for="u-role" data-design-text-token="label-md" class="font-label text-label-md text-text-primary">Role</label>
+ <select id="u-role" class="w-full px-3.5 py-2 rounded-button border border-border-subtle bg-surface-card font-body text-body-md">
+                <option value="editor" selected>Editor</option>
+                <option value="admin">Admin</option>
+              </select>
+            </div>
+ <div class="flex flex-col gap-1.5">
+              <label for="u-pwd" data-design-text-token="label-md" class="font-label text-label-md text-text-primary">Password</label>
+ <input id="u-pwd" type="password" placeholder="Minimal 8 karakter" class="w-full px-3.5 py-2 rounded-button border border-border-subtle bg-surface-card font-body text-body-md">
+            </div>
+ <div class="flex flex-col gap-1.5">
+              <label for="u-pwd2" data-design-text-token="label-md" class="font-label text-label-md text-text-primary">Konfirmasi Password</label>
+ <input id="u-pwd2" type="password" placeholder="Ulangi password" class="w-full px-3.5 py-2 rounded-button border border-border-subtle bg-surface-card font-body text-body-md">
+            </div>
+ <div class="grid grid-cols-2 gap-3 pt-2">
+ <button type="button" class="py-2.5 px-4 rounded-button border border-border-subtle text-text-primary font-label text-label-md">
+                <span data-design-text-token="label-md">Batal</span>
+              </button>
+ <button type="submit" class="py-2.5 px-4 rounded-button bg-gold-primary hover:bg-gold-light text-on-gold-primary font-label text-label-md">
+                <span data-design-text-token="label-md">Simpan</span>
+              </button>
+            </div>
+          </form>
+        </aside>
+      </div>
+    </main>
+  </div>
+
+
+</body></html>

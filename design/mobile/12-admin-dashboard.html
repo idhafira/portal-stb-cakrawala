@@ -1,0 +1,313 @@
+<!DOCTYPE html><html lang="id"><head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Admin — STB Cakrawala</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="33b54da502ea4670===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy-dark': '#081A33',
+        'on-navy-dark': '#FFFFFF',
+        'navy-primary': '#0D2A4D',
+        'on-navy-primary': '#FFFFFF',
+        'navy-medium': '#143A66',
+        'on-navy-medium': '#FFFFFF',
+        'gold-primary': '#C9A227',
+        'on-gold-primary': '#081A33',
+        'gold-light': '#E2B94B',
+        'gold-soft': '#FBF3DC',
+        'on-gold-soft': '#081A33',
+        'surface-page': '#F7F9FC',
+        'on-surface-page': '#0F172A',
+        'surface-card': '#FFFFFF',
+        'on-surface-card': '#0F172A',
+        'text-primary': '#0F172A',
+        'text-secondary': '#334155',
+        'border-subtle': '#E2E8F0',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-soft': '#DCFCE7',
+        'on-success-soft': '#15803D',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'button': '12px',
+        'card': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-desktop': '80px',
+        'section-mobile': '56px',
+        'page-margin-desktop': '24px',
+        'page-margin-mobile': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.02em', fontWeight: '800' }],
+        'display-lg-mobile': ['34px', { lineHeight: '42px', letterSpacing: '-0.02em', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.015em', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.015em', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.01em', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', fontWeight: '400' }],
+        'body-lg-mobile': ['15px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.04em', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+ <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+ <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface-page text-text-primary font-body antialiased min-h-screen flex flex-col">
+  <!-- TOP BAR -->
+ <header class="h-16 bg-surface-card border-b border-border-subtle px-page-margin-mobile flex items-center justify-between gap-3 sticky top-0 z-30">
+ <div class="flex items-center gap-3">
+ <button type="button" id="admin-menu-toggle" aria-label="Buka menu navigasi" class="w-11 h-11 rounded-button border border-border-subtle flex items-center justify-center text-navy-primary">
+        <span class="material-symbols-outlined text-[22px]">menu</span>
+      </button>
+ <div class="flex flex-col">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-navy-primary leading-tight">Dashboard</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Panel Admin</span>
+      </div>
+    </div>
+
+ <div class="flex items-center gap-2">
+ <div class="w-8 h-8 rounded-full bg-navy-primary text-on-navy-primary flex items-center justify-center">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">AS</span>
+      </div>
+      <span data-design-text-token="label-sm" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-navy-primary text-on-navy-primary font-label text-label-sm">Admin</span>
+    </div>
+  </header>
+
+  <!-- OFF-CANVAS SIDEBAR DRAWER -->
+ <div id="admin-drawer" hidden class="fixed inset-0 z-50 flex">
+    <div id="drawer-backdrop" class="fixed inset-0 bg-navy-dark/60"></div>
+ <aside class="relative z-10 w-[260px] bg-navy-dark text-on-navy-dark min-h-screen flex flex-col justify-between">
+ <div class="flex flex-col">
+ <div class="h-16 px-5 flex items-center justify-between border-b border-navy-medium/60">
+ <div class="flex items-center gap-2.5">
+ <div class="w-9 h-9 rounded-button bg-navy-primary border border-gold-primary/40 flex items-center justify-center shrink-0">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-gold-primary">C</span>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-navy-dark">STB Cakrawala</span>
+          </div>
+ <button type="button" id="drawer-close" aria-label="Tutup menu" class="w-11 h-11 rounded-button flex items-center justify-center text-on-navy-dark/80 hover:text-on-navy-dark">
+            <span class="material-symbols-outlined text-[20px]">close</span>
+          </button>
+        </div>
+
+ <nav aria-label="Menu Admin" class="p-4 flex flex-col gap-1">
+ <a href="#dashboard" class="min-h-[44px] flex items-center gap-3 px-3.5 py-2.5 rounded-button bg-navy-medium text-on-navy-dark relative">
+            <span aria-hidden="true" class="w-1 h-5 rounded-full bg-gold-primary absolute left-1"></span>
+            <span class="material-symbols-outlined text-[20px] text-gold-primary ml-1">dashboard</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Dashboard</span>
+          </a>
+ <a href="#berita" class="min-h-[44px] flex items-center gap-3 px-3.5 py-2.5 rounded-button text-on-navy-dark/75">
+            <span class="material-symbols-outlined text-[20px]">article</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Berita</span>
+          </a>
+ <a href="#pengumuman" class="min-h-[44px] flex items-center gap-3 px-3.5 py-2.5 rounded-button text-on-navy-dark/75">
+            <span class="material-symbols-outlined text-[20px]">campaign</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Pengumuman</span>
+          </a>
+ <a href="#inkubator" class="min-h-[44px] flex items-center gap-3 px-3.5 py-2.5 rounded-button text-on-navy-dark/75">
+            <span class="material-symbols-outlined text-[20px]">rocket_launch</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Inkubator</span>
+          </a>
+ <a href="#program-studi" class="min-h-[44px] flex items-center gap-3 px-3.5 py-2.5 rounded-button text-on-navy-dark/75">
+            <span class="material-symbols-outlined text-[20px]">school</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Program Studi</span>
+          </a>
+ <a href="#fasilitas" class="min-h-[44px] flex items-center gap-3 px-3.5 py-2.5 rounded-button text-on-navy-dark/75">
+            <span class="material-symbols-outlined text-[20px]">apartment</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Fasilitas</span>
+          </a>
+ <a href="#pengguna" class="min-h-[44px] flex items-center gap-3 px-3.5 py-2.5 rounded-button text-on-navy-dark/75">
+            <span class="material-symbols-outlined text-[20px]">group</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Pengguna</span>
+          </a>
+        </nav>
+      </div>
+
+ <div class="p-4 border-t border-navy-medium/60 flex flex-col gap-2">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-navy-dark">Admin STB Cakrawala</span>
+ <a href="#keluar" class="min-h-[44px] flex items-center gap-2 py-2 text-on-navy-dark/75">
+          <span class="material-symbols-outlined text-[18px]">logout</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Keluar</span>
+        </a>
+      </div>
+    </aside>
+  </div>
+
+  <!-- MAIN CONTENT -->
+ <main class="flex-1 px-page-margin-mobile py-6 flex flex-col gap-6">
+ <div class="flex flex-col gap-1">
+      <h1 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-navy-primary">Halo, Admin</h1>
+      <p data-design-text-token="body-lg-mobile" class="font-body text-body-lg-mobile text-text-secondary">Sabtu, 26 Desember 2026</p>
+    </div>
+
+    <!-- 4 Stat Cards (2x2 on mobile) -->
+ <section aria-label="Ringkasan statistik" class="grid grid-cols-2 gap-3">
+ <div data-component-id="card-elevated" data-component-type="card" class="bg-surface-card rounded-card shadow-sm shadow-navy-primary/5 border border-border-subtle p-4 flex flex-col gap-2">
+ <div class="flex items-center justify-between">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Total Berita</span>
+          <span class="material-symbols-outlined text-[20px] text-navy-primary">article</span>
+        </div>
+        <span data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-navy-primary tabular-nums">12</span>
+      </div>
+
+ <div data-component-id="card-elevated" data-component-type="card" class="bg-surface-card rounded-card shadow-sm shadow-navy-primary/5 border border-border-subtle p-4 flex flex-col gap-2">
+ <div class="flex items-center justify-between">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Pengumuman</span>
+          <span class="material-symbols-outlined text-[20px] text-navy-primary">campaign</span>
+        </div>
+        <span data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-navy-primary tabular-nums">8</span>
+      </div>
+
+ <div data-component-id="card-elevated" data-component-type="card" class="bg-surface-card rounded-card shadow-sm shadow-navy-primary/5 border border-border-subtle p-4 flex flex-col gap-2">
+ <div class="flex items-center justify-between">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Startup Binaan</span>
+          <span class="material-symbols-outlined text-[20px] text-on-gold-soft bg-gold-soft p-1 rounded-sm">rocket_launch</span>
+        </div>
+        <span data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-navy-primary tabular-nums">48</span>
+      </div>
+
+ <div data-component-id="card-elevated" data-component-type="card" class="bg-surface-card rounded-card shadow-sm shadow-navy-primary/5 border border-border-subtle p-4 flex flex-col gap-2">
+ <div class="flex items-center justify-between">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Produk</span>
+          <span class="material-symbols-outlined text-[20px] text-navy-primary">inventory_2</span>
+        </div>
+        <span data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-navy-primary tabular-nums">36</span>
+      </div>
+    </section>
+
+    <!-- Aksi Cepat -->
+ <section class="bg-surface-card rounded-card shadow-sm shadow-navy-primary/5 border border-border-subtle p-5 flex flex-col gap-3">
+      <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy-primary">Aksi Cepat</h2>
+ <a href="#tulis-berita" class="w-full py-2.5 px-4 rounded-button border-2 border-gold-primary text-navy-primary flex items-center justify-between">
+        <span data-design-text-token="label-md" class="font-label text-label-md">Tulis Berita</span>
+        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+      </a>
+ <a href="#tambah-pengumuman" class="w-full py-2.5 px-4 rounded-button border-2 border-gold-primary text-navy-primary flex items-center justify-between">
+        <span data-design-text-token="label-md" class="font-label text-label-md">Tambah Pengumuman</span>
+        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+      </a>
+ <a href="#tambah-startup" class="w-full py-2.5 px-4 rounded-button border-2 border-gold-primary text-navy-primary flex items-center justify-between">
+        <span data-design-text-token="label-md" class="font-label text-label-md">Tambah Startup</span>
+        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+      </a>
+    </section>
+
+    <!-- Berita Terbaru (Scrollable Table Wrapper) -->
+ <section class="bg-surface-card rounded-card shadow-sm shadow-navy-primary/5 border border-border-subtle p-5 flex flex-col gap-4">
+ <div class="flex items-center justify-between">
+        <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy-primary">Berita Terbaru</h2>
+ <a href="#berita" class="min-h-[44px] inline-flex items-center font-label text-label-sm text-navy-primary">
+          <span data-design-text-token="label-sm">Semua →</span>
+        </a>
+      </div>
+ <div class="overflow-x-auto">
+ <table class="w-full min-w-[440px] text-left border-collapse">
+          <thead>
+ <tr class="bg-surface-page text-text-secondary">
+              <th class="py-2.5 px-3 font-label text-label-sm uppercase"><span data-design-text-token="label-sm">Judul</span></th>
+              <th class="py-2.5 px-3 font-label text-label-sm uppercase"><span data-design-text-token="label-sm">Status</span></th>
+              <th class="py-2.5 px-3 font-label text-label-sm uppercase"><span data-design-text-token="label-sm">Tanggal</span></th>
+            </tr>
+          </thead>
+ <tbody class="divide-y divide-border-subtle">
+            <tr>
+              <td class="py-3 px-3 font-label text-label-md text-text-primary"><span data-design-text-token="label-md">STB Cakrawala Resmikan Ruang Inkubator Baru</span></td>
+              <td class="py-3 px-3"><span data-design-text-token="label-sm" class="inline-flex px-2.5 py-0.5 rounded-full bg-success-soft text-on-success-soft font-label text-label-sm">Published</span></td>
+              <td class="py-3 px-3 font-body text-body-md text-text-secondary tabular-nums"><span data-design-text-token="body-md">24 Des 2026</span></td>
+            </tr>
+            <tr>
+              <td class="py-3 px-3 font-label text-label-md text-text-primary"><span data-design-text-token="label-md">Seminar Kewirausahaan Hadirkan 5 Pendiri Startup</span></td>
+              <td class="py-3 px-3"><span data-design-text-token="label-sm" class="inline-flex px-2.5 py-0.5 rounded-full bg-gold-soft text-on-gold-soft font-label text-label-sm">Draft</span></td>
+              <td class="py-3 px-3 font-body text-body-md text-text-secondary tabular-nums"><span data-design-text-token="body-md">18 Des 2026</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Startup Terbaru -->
+ <section class="bg-surface-card rounded-card shadow-sm shadow-navy-primary/5 border border-border-subtle p-5 flex flex-col gap-4">
+      <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy-primary">Startup Terbaru</h2>
+ <div class="divide-y divide-border-subtle">
+ <div class="py-3 flex items-center justify-between gap-2">
+ <div class="flex flex-col">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-navy-primary">Kopi Loka</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-text-secondary">Kuliner</span>
+          </div>
+          <span data-design-text-token="label-sm" class="inline-flex px-2.5 py-0.5 rounded-full bg-success-soft text-on-success-soft font-label text-label-sm">Aktif</span>
+        </div>
+ <div class="py-3 flex items-center justify-between gap-2">
+ <div class="flex flex-col">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-navy-primary">EduPintar</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-text-secondary">Teknologi</span>
+          </div>
+          <span data-design-text-token="label-sm" class="inline-flex px-2.5 py-0.5 rounded-full bg-gold-soft text-on-gold-soft font-label text-label-sm">Inkubasi</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('admin-menu-toggle');
+      var drawer = document.getElementById('admin-drawer');
+      var closeBtn = document.getElementById('drawer-close');
+      var backdrop = document.getElementById('drawer-backdrop');
+      if (toggle && drawer) {
+        toggle.addEventListener('click', function () { drawer.hidden = false; });
+      }
+      if (closeBtn && drawer) {
+        closeBtn.addEventListener('click', function () { drawer.hidden = true; });
+      }
+      if (backdrop && drawer) {
+        backdrop.addEventListener('click', function () { drawer.hidden = true; });
+      }
+    })();
+  </script>
+
+
+</body></html>

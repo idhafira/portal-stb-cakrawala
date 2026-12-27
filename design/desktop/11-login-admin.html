@@ -1,0 +1,204 @@
+<!DOCTYPE html><html lang="id"><head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masuk ke Panel Admin — STB Cakrawala</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="33b54da502ea4670===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy-dark': '#081A33',
+        'on-navy-dark': '#FFFFFF',
+        'navy-primary': '#0D2A4D',
+        'on-navy-primary': '#FFFFFF',
+        'navy-medium': '#143A66',
+        'on-navy-medium': '#FFFFFF',
+        'gold-primary': '#C9A227',
+        'on-gold-primary': '#081A33',
+        'gold-light': '#E2B94B',
+        'gold-soft': '#FBF3DC',
+        'on-gold-soft': '#081A33',
+        'surface-page': '#F7F9FC',
+        'on-surface-page': '#0F172A',
+        'surface-card': '#FFFFFF',
+        'on-surface-card': '#0F172A',
+        'text-primary': '#0F172A',
+        'text-secondary': '#334155',
+        'border-subtle': '#E2E8F0',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-soft': '#DCFCE7',
+        'on-success-soft': '#15803D',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'button': '12px',
+        'card': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-desktop': '80px',
+        'section-mobile': '56px',
+        'page-margin-desktop': '24px',
+        'page-margin-mobile': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.02em', fontWeight: '800' }],
+        'display-lg-mobile': ['34px', { lineHeight: '42px', letterSpacing: '-0.02em', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.015em', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.015em', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.01em', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', fontWeight: '400' }],
+        'body-lg-mobile': ['15px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.04em', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+ <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+ <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface-card text-text-primary font-body antialiased min-h-screen">
+ <main class="min-h-screen grid grid-cols-1 lg:grid-cols-12">
+    <!-- Left 45% Navy Panel (5/12 cols ~42-45%) -->
+ <section class="lg:col-span-5 bg-gradient-to-br from-navy-primary to-navy-dark text-on-navy-dark relative overflow-hidden p-gutter-xl lg:p-12 flex flex-col justify-between min-h-[320px] lg:min-h-screen">
+      <!-- Subtle decorative arcs -->
+      <div aria-hidden="true" class="pointer-events-none absolute -top-24 -right-24 w-80 h-80 rounded-full border border-on-navy-dark/10"></div>
+      <div aria-hidden="true" class="pointer-events-none absolute -top-12 -right-12 w-56 h-56 rounded-full border border-on-navy-dark/10"></div>
+      <div aria-hidden="true" class="pointer-events-none absolute -bottom-32 -left-24 w-96 h-96 rounded-full border border-on-navy-dark/10"></div>
+
+      <!-- Brand Logo Mark -->
+ <div class="relative z-10 flex items-center gap-3">
+ <div class="w-11 h-11 rounded-button bg-navy-medium border border-gold-primary/40 flex items-center justify-center shrink-0">
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-gold-primary">C</span>
+        </div>
+ <div class="flex flex-col">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-navy-dark leading-tight">STB Cakrawala</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-navy-dark/75">Sekolah Tinggi Bisnis</span>
+        </div>
+      </div>
+
+      <!-- Headline & Supporting Text -->
+ <div class="relative z-10 my-auto py-12 max-w-md flex flex-col gap-4">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-gold-primary">Portal Administrasi</span>
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-navy-dark text-balance">Kelola Konten STB Cakrawala</h1>
+ <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-navy-dark/80 text-pretty">
+          Pusat pengelolaan berita, pengumuman akademik, direktori startup inkubator, serta data program studi dalam satu sistem terpadu.
+        </p>
+      </div>
+
+      <!-- Bottom Note -->
+ <div class="relative z-10 flex items-center gap-2 text-on-navy-dark/70">
+        <span class="material-symbols-outlined text-[18px] text-gold-primary">verified_user</span>
+        <span data-design-text-token="body-md" class="font-body text-body-md">Akses terenkripsi untuk pengelola resmi kampus.</span>
+      </div>
+    </section>
+
+    <!-- Right 55% White Area -->
+ <section class="lg:col-span-7 bg-surface-page flex items-center justify-center p-gutter-xl lg:p-12">
+ <div data-component-id="card-elevated" data-component-type="card" class="w-full max-w-[420px] bg-surface-card rounded-card border border-border-subtle shadow-sm shadow-navy-primary/5 p-8 flex flex-col gap-6">
+ <div class="flex flex-col gap-2">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy-primary">Masuk ke Panel Admin</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-text-secondary">Gunakan akun yang diberikan admin.</p>
+        </div>
+
+ <form class="flex flex-col gap-5" onsubmit="return false;">
+          <!-- Email Input -->
+ <div class="flex flex-col gap-2">
+            <label for="login-email" data-design-text-token="label-md" class="font-label text-label-md text-text-primary">Email</label>
+ <div class="relative">
+              <span class="material-symbols-outlined text-[20px] text-text-secondary absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none">mail</span>
+ <input id="login-email" type="email" value="editor@stbcakrawala.test" placeholder="nama@stbcakrawala.ac.id" class="w-full pl-11 pr-4 py-2.5 rounded-button border border-border-subtle bg-surface-card font-body text-body-md text-text-primary placeholder:text-text-secondary/60 focus:border-navy-primary focus:ring-2 focus:ring-navy-primary/20">
+            </div>
+          </div>
+
+          <!-- Password Input with Validation Error Example -->
+ <div class="flex flex-col gap-2">
+            <label for="login-password" data-design-text-token="label-md" class="font-label text-label-md text-text-primary">Password</label>
+ <div class="relative">
+              <span class="material-symbols-outlined text-[20px] text-text-secondary absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none">lock</span>
+ <input id="login-password" type="password" value="••••••••••" placeholder="Masukkan password" class="w-full pl-11 pr-11 py-2.5 rounded-button border border-error bg-surface-card font-body text-body-md text-text-primary focus:border-error focus:ring-2 focus:ring-error/20">
+ <button type="button" id="toggle-password" aria-label="Tampilkan atau sembunyikan password" class="absolute right-3 top-1/2 -translate-y-1/2 text-text-secondary hover:text-navy-primary p-1 rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy-primary">
+                <span id="toggle-password-icon" class="material-symbols-outlined text-[20px]">visibility</span>
+              </button>
+            </div>
+ <div class="flex items-center gap-1.5 text-error">
+              <span class="material-symbols-outlined text-[16px]">error</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Email atau password salah.</span>
+            </div>
+          </div>
+
+          <!-- Ingat Saya -->
+ <div class="flex items-center justify-between">
+ <label class="inline-flex items-center gap-2.5 cursor-pointer">
+ <input type="checkbox" checked class="w-4 h-4 rounded-sm border-border-subtle text-navy-primary focus:ring-navy-primary/30">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-text-secondary">Ingat saya</span>
+            </label>
+          </div>
+
+          <!-- Submit Button -->
+ <button type="submit" data-component-id="button-primary" data-component-type="button" class="w-full py-3 px-6 rounded-button bg-gold-primary hover:bg-gold-light text-on-gold-primary font-label text-label-lg transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy-primary focus-visible:ring-offset-2">
+            <span data-design-text-token="label-lg">Masuk</span>
+          </button>
+
+          <p data-design-text-token="body-md" class="font-body text-body-md text-text-secondary text-center">Khusus admin dan editor.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('toggle-password');
+      var input = document.getElementById('login-password');
+      var icon = document.getElementById('toggle-password-icon');
+      if (btn && input && icon) {
+        btn.addEventListener('click', function () {
+          var isPwd = input.type === 'password';
+          input.type = isPwd ? 'text' : 'password';
+          icon.textContent = isPwd ? 'visibility_off' : 'visibility';
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

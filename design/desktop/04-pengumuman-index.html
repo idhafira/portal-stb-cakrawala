@@ -1,0 +1,381 @@
+<!DOCTYPE html><html lang="id"><head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pengumuman — Sekolah Tinggi Bisnis Cakrawala</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="33b54da502ea4670===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy-dark': '#081A33',
+        'on-navy-dark': '#FFFFFF',
+        'navy-primary': '#0D2A4D',
+        'on-navy-primary': '#FFFFFF',
+        'navy-medium': '#143A66',
+        'on-navy-medium': '#FFFFFF',
+        'gold-primary': '#C9A227',
+        'on-gold-primary': '#081A33',
+        'gold-light': '#E2B94B',
+        'gold-soft': '#FBF3DC',
+        'on-gold-soft': '#081A33',
+        'surface-page': '#F7F9FC',
+        'on-surface-page': '#0F172A',
+        'surface-card': '#FFFFFF',
+        'on-surface-card': '#0F172A',
+        'text-primary': '#0F172A',
+        'text-secondary': '#334155',
+        'border-subtle': '#E2E8F0',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-soft': '#DCFCE7',
+        'on-success-soft': '#15803D',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'button': '12px',
+        'card': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-desktop': '80px',
+        'section-mobile': '56px',
+        'page-margin-desktop': '24px',
+        'page-margin-mobile': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.02em', fontWeight: '800' }],
+        'display-lg-mobile': ['34px', { lineHeight: '42px', letterSpacing: '-0.02em', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.015em', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.015em', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.01em', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', fontWeight: '400' }],
+        'body-lg-mobile': ['15px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.04em', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+ <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+ <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface-page text-text-primary font-body antialiased min-h-screen flex flex-col">
+
+  <!-- STICKY NAVBAR -->
+ <header class="sticky top-0 z-50 bg-surface-card/95 backdrop-blur-md border-b border-border-subtle">
+ <div class="max-w-[1280px] mx-auto px-page-margin-mobile lg:px-page-margin-desktop h-20 flex items-center justify-between gap-6">
+ <a href="#beranda" class="flex items-center gap-3 shrink-0">
+ <div class="w-10 h-10 rounded-button bg-navy-primary flex items-center justify-center shrink-0">
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-gold-primary">C</span>
+        </div>
+ <div class="flex flex-col">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-navy-primary leading-tight">STB Cakrawala</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-text-secondary">Sekolah Tinggi Bisnis</span>
+        </div>
+      </a>
+
+ <nav aria-label="Navigasi utama" class="hidden lg:flex items-center gap-6">
+        <a href="#beranda" class="font-label text-label-md text-text-secondary hover:text-navy-primary transition-colors"><span data-design-text-token="label-md">Beranda</span></a>
+        <a href="#profil" class="font-label text-label-md text-text-secondary hover:text-navy-primary transition-colors"><span data-design-text-token="label-md">Profil</span></a>
+        <a href="#program-studi" class="font-label text-label-md text-text-secondary hover:text-navy-primary transition-colors"><span data-design-text-token="label-md">Program Studi</span></a>
+        <a href="#berita" class="font-label text-label-md text-text-secondary hover:text-navy-primary transition-colors"><span data-design-text-token="label-md">Berita</span></a>
+        <a href="#pengumuman" aria-current="page" class="font-label text-label-md text-navy-primary border-b-2 border-gold-primary pb-1"><span data-design-text-token="label-md">Pengumuman</span></a>
+        <a href="#inkubator" class="font-label text-label-md text-text-secondary hover:text-navy-primary transition-colors"><span data-design-text-token="label-md">Inkubator</span></a>
+        <a href="#fasilitas" class="font-label text-label-md text-text-secondary hover:text-navy-primary transition-colors"><span data-design-text-token="label-md">Fasilitas</span></a>
+      </nav>
+
+ <div class="flex items-center gap-3">
+ <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="hidden lg:inline-flex items-center justify-center bg-gold-primary text-on-gold-primary hover:bg-gold-light px-5 py-2.5 rounded-button transition-colors cursor-pointer">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Daftar Sekarang</span>
+        </button>
+ <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-button text-navy-primary hover:bg-surface-page cursor-pointer">
+          <span class="material-symbols-outlined text-[24px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+ <div id="mobile-nav-drawer" hidden class="lg:hidden bg-surface-card border-t border-border-subtle px-page-margin-mobile py-4">
+ <nav aria-label="Navigasi mobile" class="flex flex-col gap-3">
+        <a href="#beranda" class="font-label text-label-md text-text-secondary py-2 pl-3">Beranda</a>
+        <a href="#profil" class="font-label text-label-md text-text-secondary py-2 pl-3">Profil</a>
+        <a href="#program-studi" class="font-label text-label-md text-text-secondary py-2 pl-3">Program Studi</a>
+        <a href="#berita" class="font-label text-label-md text-text-secondary py-2 pl-3">Berita</a>
+        <a href="#pengumuman" aria-current="page" class="font-label text-label-md text-navy-primary py-2 border-l-2 border-gold-primary pl-3">Pengumuman</a>
+        <a href="#inkubator" class="font-label text-label-md text-text-secondary py-2 pl-3">Inkubator</a>
+        <a href="#fasilitas" class="font-label text-label-md text-text-secondary py-2 pl-3">Fasilitas</a>
+ <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="mt-2 w-full inline-flex items-center justify-center bg-gold-primary text-on-gold-primary px-5 py-3 rounded-button">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Daftar Sekarang</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+ <main class="flex-1">
+    <!-- HEADER -->
+ <section class="bg-surface-page pt-10 pb-8 border-b border-border-subtle">
+ <div class="max-w-[900px] mx-auto px-page-margin-mobile lg:px-0 flex flex-col gap-3">
+ <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-text-secondary">
+          <a href="#beranda" data-design-text-token="body-md" class="font-body text-body-md hover:text-navy-primary">Beranda</a>
+          <span data-design-text-token="body-md" class="font-body text-body-md">/</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-navy-primary">Pengumuman</span>
+        </nav>
+
+        <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-navy-primary">Pengumuman</h1>
+ <p data-design-text-token="body-lg" class="font-body text-body-lg-mobile lg:text-body-lg text-text-secondary">
+          Informasi resmi terbaru untuk mahasiswa dan civitas akademika.
+        </p>
+      </div>
+    </section>
+
+    <!-- 8 ANNOUNCEMENT CARDS -->
+ <section class="py-section-mobile lg:py-section-desktop">
+ <div class="max-w-[900px] mx-auto px-page-margin-mobile lg:px-0 flex flex-col gap-4">
+        <!-- 1 -->
+ <a href="#pengumuman-1" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface-card text-on-surface-card rounded-card border border-border-subtle shadow-sm shadow-navy-primary/5 p-5 flex items-center gap-5 hover:border-gold-primary/60 transition-all duration-state-change">
+ <div class="w-16 h-16 rounded-button bg-gold-soft text-on-gold-soft flex flex-col items-center justify-center shrink-0">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm leading-none tabular-nums">12</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Nov</span>
+          </div>
+ <div class="flex-1 min-w-0 flex flex-col gap-1">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy-primary">Jadwal Ujian Tengah Semester Ganjil</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-text-secondary line-clamp-2">Pelaksanaan UTS berlangsung serentak di seluruh program studi mulai pukul 08.00 WIB sesuai ruang masing-masing.</p>
+          </div>
+          <span data-design-text-token="label-md" class="hidden sm:inline-flex font-label text-label-md text-navy-primary shrink-0">Lihat Detail →</span>
+        </a>
+
+        <!-- 2 -->
+ <a href="#pengumuman-2" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface-card text-on-surface-card rounded-card border border-border-subtle shadow-sm shadow-navy-primary/5 p-5 flex items-center gap-5 hover:border-gold-primary/60 transition-all duration-state-change">
+ <div class="w-16 h-16 rounded-button bg-gold-soft text-on-gold-soft flex flex-col items-center justify-center shrink-0">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm leading-none tabular-nums">09</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Nov</span>
+          </div>
+ <div class="flex-1 min-w-0 flex flex-col gap-1">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy-primary">Pembukaan Pendaftaran Startup Batch 7</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-text-secondary line-clamp-2">Pendaftaran inkubasi bisnis mahasiswa dibuka bagi tim lintas jurusan dengan proposal model bisnis dan purwarupa awal.</p>
+          </div>
+          <span data-design-text-token="label-md" class="hidden sm:inline-flex font-label text-label-md text-navy-primary shrink-0">Lihat Detail →</span>
+        </a>
+
+        <!-- 3 -->
+ <a href="#pengumuman-3" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface-card text-on-surface-card rounded-card border border-border-subtle shadow-sm shadow-navy-primary/5 p-5 flex items-center gap-5 hover:border-gold-primary/60 transition-all duration-state-change">
+ <div class="w-16 h-16 rounded-button bg-gold-soft text-on-gold-soft flex flex-col items-center justify-center shrink-0">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm leading-none tabular-nums">04</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Nov</span>
+          </div>
+ <div class="flex-1 min-w-0 flex flex-col gap-1">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy-primary">Libur Hari Raya</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-text-secondary line-clamp-2">Kegiatan perkuliahan dan layanan administrasi kampus diliburkan sesuai kalender akademik tahun ajaran 2026/2027.</p>
+          </div>
+          <span data-design-text-token="label-md" class="hidden sm:inline-flex font-label text-label-md text-navy-primary shrink-0">Lihat Detail →</span>
+        </a>
+
+        <!-- 4 -->
+ <a href="#pengumuman-4" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface-card text-on-surface-card rounded-card border border-border-subtle shadow-sm shadow-navy-primary/5 p-5 flex items-center gap-5 hover:border-gold-primary/60 transition-all duration-state-change">
+ <div class="w-16 h-16 rounded-button bg-gold-soft text-on-gold-soft flex flex-col items-center justify-center shrink-0">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm leading-none tabular-nums">29</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Okt</span>
+          </div>
+ <div class="flex-1 min-w-0 flex flex-col gap-1">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy-primary">Beasiswa Prestasi Semester Genap</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-text-secondary line-clamp-2">Pengajuan berkas beasiswa potongan UKT hingga 100% bagi mahasiswa berprestasi akademik maupun kewirausahaan.</p>
+          </div>
+          <span data-design-text-token="label-md" class="hidden sm:inline-flex font-label text-label-md text-navy-primary shrink-0">Lihat Detail →</span>
+        </a>
+
+        <!-- 5 -->
+ <a href="#pengumuman-5" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface-card text-on-surface-card rounded-card border border-border-subtle shadow-sm shadow-navy-primary/5 p-5 flex items-center gap-5 hover:border-gold-primary/60 transition-all duration-state-change">
+ <div class="w-16 h-16 rounded-button bg-gold-soft text-on-gold-soft flex flex-col items-center justify-center shrink-0">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm leading-none tabular-nums">24</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Okt</span>
+          </div>
+ <div class="flex-1 min-w-0 flex flex-col gap-1">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy-primary">Kegiatan Mentor Inkubator Minggu Ini</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-text-secondary line-clamp-2">Sesi konsultasi validasi pasar dan proyeksi keuangan bersama mentor industri dilaksanakan setiap Kamis pukul 14.00 WIB.</p>
+          </div>
+          <span data-design-text-token="label-md" class="hidden sm:inline-flex font-label text-label-md text-navy-primary shrink-0">Lihat Detail →</span>
+        </a>
+
+        <!-- 6 -->
+ <a href="#pengumuman-6" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface-card text-on-surface-card rounded-card border border-border-subtle shadow-sm shadow-navy-primary/5 p-5 flex items-center gap-5 hover:border-gold-primary/60 transition-all duration-state-change">
+ <div class="w-16 h-16 rounded-button bg-gold-soft text-on-gold-soft flex flex-col items-center justify-center shrink-0">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm leading-none tabular-nums">19</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Okt</span>
+          </div>
+ <div class="flex-1 min-w-0 flex flex-col gap-1">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy-primary">Pengisian KRS Semester Genap 2026/2027</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-text-secondary line-clamp-2">Mahasiswa wajib berkonsultasi dengan dosen wali sebelum melakukan pengisian Kartu Rencana Studi secara daring.</p>
+          </div>
+          <span data-design-text-token="label-md" class="hidden sm:inline-flex font-label text-label-md text-navy-primary shrink-0">Lihat Detail →</span>
+        </a>
+
+        <!-- 7 -->
+ <a href="#pengumuman-7" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface-card text-on-surface-card rounded-card border border-border-subtle shadow-sm shadow-navy-primary/5 p-5 flex items-center gap-5 hover:border-gold-primary/60 transition-all duration-state-change">
+ <div class="w-16 h-16 rounded-button bg-gold-soft text-on-gold-soft flex flex-col items-center justify-center shrink-0">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm leading-none tabular-nums">14</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Okt</span>
+          </div>
+ <div class="flex-1 min-w-0 flex flex-col gap-1">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy-primary">Jadwal Wisuda Sarjana Angkatan XIV</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-text-secondary line-clamp-2">Calon wisudawan dimohon melengkapi berkas yudisium dan mengambil toga di Bagian Kemahasiswaan.</p>
+          </div>
+          <span data-design-text-token="label-md" class="hidden sm:inline-flex font-label text-label-md text-navy-primary shrink-0">Lihat Detail →</span>
+        </a>
+
+        <!-- 8 -->
+ <a href="#pengumuman-8" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface-card text-on-surface-card rounded-card border border-border-subtle shadow-sm shadow-navy-primary/5 p-5 flex items-center gap-5 hover:border-gold-primary/60 transition-all duration-state-change">
+ <div class="w-16 h-16 rounded-button bg-gold-soft text-on-gold-soft flex flex-col items-center justify-center shrink-0">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm leading-none tabular-nums">08</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Okt</span>
+          </div>
+ <div class="flex-1 min-w-0 flex flex-col gap-1">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy-primary">Pemutakhiran Data Mahasiswa di Portal Akademik</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-text-secondary line-clamp-2">Seluruh mahasiswa aktif diharapkan memeriksa kesesuaian data kependudukan dan kontak darurat pada portal SIAKAD.</p>
+          </div>
+          <span data-design-text-token="label-md" class="hidden sm:inline-flex font-label text-label-md text-navy-primary shrink-0">Lihat Detail →</span>
+        </a>
+
+        <!-- EMPTY STATE (reusable) -->
+ <div hidden class="bg-surface-card rounded-card shadow-sm shadow-navy-primary/5 border-2 border-dashed border-border-subtle p-10 flex flex-col items-center text-center gap-3">
+          <span class="material-symbols-outlined text-[28px] text-navy-primary" aria-hidden="true">campaign</span>
+          <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy-primary">Belum ada pengumuman.</p>
+        </div>
+
+        <!-- PAGINATION -->
+ <nav aria-label="Navigasi halaman pengumuman" class="pt-6 flex flex-wrap items-center justify-center gap-2">
+          <a href="#prev" class="inline-flex items-center justify-center px-4 py-2 rounded-button border border-border-subtle bg-surface-card text-text-secondary font-label text-label-md">Sebelumnya</a>
+          <a href="#page-1" aria-current="page" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-navy-primary text-on-navy-primary border-2 border-gold-primary font-label text-label-md tabular-nums">1</a>
+          <a href="#page-2" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-card text-navy-primary border border-border-subtle hover:border-navy-primary font-label text-label-md tabular-nums">2</a>
+          <a href="#next" class="inline-flex items-center justify-center px-4 py-2 rounded-button border border-border-subtle bg-surface-card text-navy-primary hover:border-navy-primary font-label text-label-md">Berikutnya</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+ <footer class="bg-navy-dark text-on-navy-dark pt-16 pb-8">
+ <div class="max-w-[1280px] mx-auto px-page-margin-mobile lg:px-page-margin-desktop grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-on-navy-dark/10">
+ <div class="lg:col-span-4 flex flex-col gap-4">
+ <div class="flex items-center gap-3">
+ <div class="w-10 h-10 rounded-button bg-navy-medium flex items-center justify-center shrink-0 border border-gold-primary/40">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-gold-primary">C</span>
+          </div>
+ <div class="flex flex-col">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-navy-dark">STB Cakrawala</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-navy-dark/70">Sekolah Tinggi Bisnis</span>
+          </div>
+        </div>
+ <p data-design-text-token="body-md" class="font-body text-body-md text-on-navy-dark/75 max-w-sm">
+          Mencetak wirausahawan dan pemimpin bisnis modern melalui kurikulum terapan, bimbingan mentor industri, dan inkubator startup aktif.
+        </p>
+      </div>
+
+ <div class="lg:col-span-2 flex flex-col gap-3">
+        <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-on-navy-dark">Jelajahi</h3>
+ <ul class="flex flex-col gap-2.5 text-on-navy-dark/75">
+          <li><a href="#beranda" class="font-body text-body-md hover:text-gold-primary transition-colors">Beranda</a></li>
+          <li><a href="#profil" class="font-body text-body-md hover:text-gold-primary transition-colors">Profil Kampus</a></li>
+          <li><a href="#program-studi" class="font-body text-body-md hover:text-gold-primary transition-colors">Program Studi</a></li>
+          <li><a href="#berita" class="font-body text-body-md hover:text-gold-primary transition-colors">Berita &amp; Kegiatan</a></li>
+          <li><a href="#fasilitas" class="font-body text-body-md hover:text-gold-primary transition-colors">Fasilitas</a></li>
+        </ul>
+      </div>
+
+ <div class="lg:col-span-2 flex flex-col gap-3">
+        <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-on-navy-dark">Layanan</h3>
+ <ul class="flex flex-col gap-2.5 text-on-navy-dark/75">
+          <li><a href="#inkubator" class="font-body text-body-md hover:text-gold-primary transition-colors">Inkubator Bisnis</a></li>
+          <li><a href="#pengumuman" class="font-body text-body-md hover:text-gold-primary transition-colors">Beasiswa Prestasi</a></li>
+          <li><a href="#alumni" class="font-body text-body-md hover:text-gold-primary transition-colors">Jaringan Alumni</a></li>
+          <li><a href="#admisi" class="font-body text-body-md hover:text-gold-primary transition-colors">Admisi Mahasiswa</a></li>
+        </ul>
+      </div>
+
+ <div class="lg:col-span-4 flex flex-col gap-3">
+        <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-on-navy-dark">Kontak</h3>
+ <ul class="flex flex-col gap-2.5 text-on-navy-dark/75">
+ <li class="flex items-start gap-2.5">
+            <span class="material-symbols-outlined text-[18px] text-gold-primary shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md">Jl. Cakrawala No. 21, Bandung 40132</span>
+          </li>
+ <li class="flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[18px] text-gold-primary shrink-0" aria-hidden="true">call</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md tabular-nums">(022) 8765-4321</span>
+          </li>
+ <li class="flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[18px] text-gold-primary shrink-0" aria-hidden="true">mail</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md">admisi@stbcakrawala.ac.id</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+ <div class="max-w-[1280px] mx-auto px-page-margin-mobile lg:px-page-margin-desktop pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-on-navy-dark/65">
+      <p data-design-text-token="body-md" class="font-body text-body-md">© 2026 Sekolah Tinggi Bisnis Cakrawala. All rights reserved.</p>
+ <div class="flex items-center gap-6">
+        <a href="#privasi" class="font-body text-body-md hover:text-on-navy-dark transition-colors">Kebijakan Privasi</a>
+        <a href="#ketentuan" class="font-body text-body-md hover:text-on-navy-dark transition-colors">Syarat &amp; Ketentuan</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var drawer = document.getElementById('mobile-nav-drawer');
+      if (toggle && drawer) {
+        toggle.addEventListener('click', function () {
+          var isHidden = drawer.hasAttribute('hidden');
+          if (isHidden) {
+            drawer.removeAttribute('hidden');
+            toggle.setAttribute('aria-expanded', 'true');
+          } else {
+            drawer.setAttribute('hidden', '');
+            toggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

@@ -26,6 +26,7 @@ Semua file di folder ini adalah salinan yang sudah dinamai ulang dari folder ars
 | `18-admin-pengguna.png` | Admin — manajemen pengguna | `admin_pengguna_desktop_1366px` |
 | `19-daftar-proyek.png` | **Belum ada** — screenshot halaman daftar proyek Stitch (Tugas 4) | perlu diambil dari halaman utama Stitch |
 | `20-api-key-tersamar.png` | Dialog API key Stitch; seluruh nilai key sudah ditutup kotak hitam "API key disamarkan" (Tugas 5) | `SS/API KEY.png` (versi tersamar) |
+| `21-mcp-setup-tersamar.png` | Halaman **Setup MCP** Stitch (Client: VS Code, URL `https://stitch.googleapis.com/mcp`, header `X-Goog-Api-Key`); nilai key di dropdown dan di contoh konfigurasi sudah ditutup kotak hitam. Catatan: ini screenshot panduan setup, bukan bukti koneksi aktif | `SS/MCP.png` (versi tersamar) |
 
 ### `stitch/mobile/` — 16 layar mobile final (ekspor Revisi 2)
 

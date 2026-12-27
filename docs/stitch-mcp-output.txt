@@ -1,0 +1,27 @@
+# Output MCP Stitch — daftar proyek (tool: list_projects)
+# Server : https://stitch.googleapis.com/mcp
+# Diambil: 2026-12-27 (readTime server: 2026-12-27T04:35:34.406Z)
+# Isi    : respons MCP list_projects; URL unduhan thumbnail disembunyikan; tidak ada kredensial di berkas ini.
+{
+  "projects": [
+    {
+      "createTime": "2026-12-26T18:09:17.253054Z",
+      "dataBoundary": "CONSUMER_3P",
+      "designTheme": {},
+      "metadata": {
+        "userRole": "OWNER"
+      },
+      "name": "projects/6368420422165382770",
+      "origin": "WEB",
+      "projectType": "DESIGN_V2",
+      "readTime": "2026-12-27T04:35:34.406Z",
+      "thumbnailScreenshot": {
+        "name": "projects/6368420422165382770/files/11570356449872141492",
+        "downloadUrl": "<URL thumbnail disembunyikan>"
+      },
+      "title": "Portal STB Cakrawala",
+      "updateTime": "2026-12-26T19:51:45.428177Z",
+      "visibility": "PRIVATE"
+    }
+  ]
+}
