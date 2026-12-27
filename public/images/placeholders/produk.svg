@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" role="img" aria-labelledby="judul-produk">
+  <title id="judul-produk">Ilustrasi produk startup mahasiswa</title>
+  <defs>
+    <linearGradient id="latarProduk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBF3DC"/>
+      <stop offset="1" stop-color="#F3E3B5"/>
+    </linearGradient>
+    <linearGradient id="emasProduk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E2B94B"/>
+      <stop offset="1" stop-color="#C9A227"/>
+    </linearGradient>
+    <linearGradient id="navyProduk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#143A66"/>
+      <stop offset="1" stop-color="#081A33"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="450" fill="url(#latarProduk)"/>
+
+  <circle cx="508" cy="84" r="110" fill="#C9A227" fill-opacity="0.14"/>
+  <circle cx="76" cy="396" r="120" fill="#0D2A4D" fill-opacity="0.06"/>
+  <g stroke="#0D2A4D" stroke-opacity="0.05" stroke-width="1">
+    <path d="M0 90h600M0 180h600M0 270h600M0 360h600"/>
+    <path d="M100 0v450M200 0v450M300 0v450M400 0v450M500 0v450"/>
+  </g>
+
+  <!-- Kotak produk -->
+  <g transform="translate(170 112)">
+    <ellipse cx="130" cy="274" rx="118" ry="16" fill="#0D2A4D" fill-opacity="0.14"/>
+    <path d="M30 82l100-42 100 42v166l-100 42-100-42z" fill="url(#navyProduk)"/>
+    <path d="M130 124l100-42v166l-100 42z" fill="#0B2242"/>
+    <path d="M30 82l100 42 100-42-100-42z" fill="#1C4E86"/>
+    <path d="M130 124v166" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+    <path d="M80 61l100 42v34L80 95z" fill="url(#emasProduk)"/>
+    <rect x="64" y="152" width="52" height="34" rx="9" fill="#FBF3DC"/>
+    <path d="M76 166h28M76 174h18" stroke="#0D2A4D" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Kilau emas -->
+  <g fill="#C9A227">
+    <path d="M448 168l8 22 22 8-22 8-8 22-8-22-22-8 22-8z" fill-opacity="0.85"/>
+    <path d="M106 128l5 14 14 5-14 5-5 14-5-14-14-5 14-5z" fill-opacity="0.55"/>
+  </g>
+</svg>

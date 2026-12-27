@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-labelledby="judul-startup">
+  <title id="judul-startup">Ilustrasi logo startup mahasiswa</title>
+  <defs>
+    <linearGradient id="latarStartup" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#143A66"/>
+      <stop offset="1" stop-color="#081A33"/>
+    </linearGradient>
+    <linearGradient id="emasStartup" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E2B94B"/>
+      <stop offset="1" stop-color="#C9A227"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="48" fill="url(#latarStartup)"/>
+  <circle cx="316" cy="84" r="92" fill="#E2B94B" fill-opacity="0.14"/>
+  <circle cx="84" cy="330" r="110" fill="#FFFFFF" fill-opacity="0.04"/>
+  <g transform="translate(112 118)">
+    <path d="M88 0c46 34 66 82 62 132l-40 22H66l-40-22C22 82 42 34 88 0z" fill="url(#emasStartup)"/>
+    <circle cx="88" cy="70" r="22" fill="#0D2A4D"/>
+    <path d="M52 154l-24 42 42-18zM124 154l24 42-42-18z" fill="#E2B94B"/>
+    <path d="M88 132v56" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>

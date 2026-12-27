@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-labelledby="judul-direktur">
+  <title id="judul-direktur">Ilustrasi Direktur STB Cakrawala</title>
+  <defs>
+    <linearGradient id="latarDir" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#143A66"/>
+      <stop offset="0.6" stop-color="#0D2A4D"/>
+      <stop offset="1" stop-color="#081A33"/>
+    </linearGradient>
+    <linearGradient id="emasDir" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E2B94B"/>
+      <stop offset="1" stop-color="#C9A227"/>
+    </linearGradient>
+    <linearGradient id="jasDir" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1C4E86"/>
+      <stop offset="1" stop-color="#10325A"/>
+    </linearGradient>
+    <radialGradient id="cahayaDir" cx="0.5" cy="0.3" r="0.6">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#latarDir)"/>
+  <rect width="800" height="1000" fill="url(#cahayaDir)"/>
+
+  <circle cx="400" cy="372" r="268" fill="#FFFFFF" fill-opacity="0.04"/>
+  <circle cx="400" cy="372" r="268" fill="none" stroke="#E2B94B" stroke-opacity="0.35" stroke-width="4"/>
+  <circle cx="400" cy="372" r="306" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="2"/>
+
+  <g stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1">
+    <path d="M0 160h800M0 320h800M0 480h800M0 640h800M0 800h800"/>
+  </g>
+
+  <!-- Siluet potret profesional -->
+  <g>
+    <!-- Bahu dan jas -->
+    <path d="M136 1000c14-176 96-272 222-306l42-12 42 12c126 34 208 130 222 306z" fill="url(#jasDir)"/>
+    <!-- Kemeja -->
+    <path d="M332 690l68 118 68-118 32 14-30 296h-140l-30-296z" fill="#F7F9FC"/>
+    <!-- Kerah -->
+    <path d="M332 690l48 88-34 40-46-102z" fill="#FFFFFF"/>
+    <path d="M468 690l-48 88 34 40 46-102z" fill="#FFFFFF"/>
+    <!-- Dasi emas -->
+    <path d="M382 760h36l14 26-32 172-32-172z" fill="url(#emasDir)"/>
+    <!-- Lapel jas -->
+    <path d="M332 690l-42 20 62 156 22-86z" fill="#081A33" fill-opacity="0.35"/>
+    <path d="M468 690l42 20-62 156-22-86z" fill="#081A33" fill-opacity="0.35"/>
+
+    <!-- Leher -->
+    <path d="M356 602h88v86c0 20-20 34-44 34s-44-14-44-34z" fill="#D9A57C"/>
+    <!-- Kepala -->
+    <ellipse cx="400" cy="452" rx="112" ry="134" fill="#E6B48C"/>
+    <!-- Rambut -->
+    <path d="M286 446c-8-112 54-168 122-166 76 2 128 62 110 176-10-48-32-76-62-86-44 28-106 26-140-4-14 22-24 48-30 80z" fill="#17233A"/>
+    <path d="M512 434c22 22 24 72 4 106l-12-64z" fill="#17233A"/>
+    <!-- Telinga -->
+    <ellipse cx="288" cy="474" rx="16" ry="28" fill="#D9A57C"/>
+    <ellipse cx="512" cy="474" rx="16" ry="28" fill="#D9A57C"/>
+    <!-- Alis -->
+    <path d="M336 430c14-9 32-9 46-2M418 428c14-7 32-7 46 2" fill="none" stroke="#17233A" stroke-width="7" stroke-linecap="round"/>
+    <!-- Mata -->
+    <ellipse cx="358" cy="460" rx="9" ry="11" fill="#17233A"/>
+    <ellipse cx="442" cy="460" rx="9" ry="11" fill="#17233A"/>
+    <!-- Hidung -->
+    <path d="M400 468c-6 22-14 36-4 46 6 6 16 6 22 0" fill="none" stroke="#C58D63" stroke-width="6" stroke-linecap="round"/>
+    <!-- Senyum -->
+    <path d="M364 540c22 20 50 20 72 0" fill="none" stroke="#A86244" stroke-width="7" stroke-linecap="round"/>
+    <!-- Kacamata -->
+    <g fill="none" stroke="#E2B94B" stroke-width="5">
+      <rect x="324" y="436" width="68" height="48" rx="16"/>
+      <rect x="408" y="436" width="68" height="48" rx="16"/>
+      <path d="M392 456h16M324 452l-26-8M476 452l26-8"/>
+    </g>
+  </g>
+
+  <!-- Aksen emas bawah -->
+  <rect x="64" y="932" width="96" height="10" rx="5" fill="url(#emasDir)"/>
+  <rect x="176" y="932" width="32" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.35"/>
+</svg>

@@ -6,6 +6,64 @@
 @source '../**/*.js';
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
+
+    /* Palet navy STB Cakrawala */
+    --color-navy-50: #eef4fb;
+    --color-navy-100: #dce8f5;
+    --color-navy-700: #1c4e86;
+    --color-navy-800: #143a66;
+    --color-navy-900: #0d2a4d;
+    --color-navy-950: #081a33;
+
+    /* Palet emas STB Cakrawala */
+    --color-gold-100: #fbf3dc;
+    --color-gold-400: #e2b94b;
+    --color-gold-500: #c9a227;
+    --color-gold-600: #a47e16;
+
+    /* Netral */
+    --color-surface: #f7f9fc;
+    --color-line: #e2e8f0;
+
+    /* Bayangan halus khas kartu */
+    --shadow-card: 0 10px 30px -10px rgba(8, 26, 51, 0.08);
+    --shadow-card-hover: 0 16px 36px -12px rgba(8, 26, 51, 0.14);
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        @apply bg-surface font-sans text-slate-900 antialiased;
+    }
+
+    ::selection {
+        background-color: var(--color-gold-400);
+        color: var(--color-navy-950);
+    }
+}
+
+/* Alpine: hindari kilatan elemen sebelum inisialisasi */
+[x-cloak] {
+    display: none !important;
+}
+
+/* Hormati preferensi pengguna yang membatasi animasi */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
 }
