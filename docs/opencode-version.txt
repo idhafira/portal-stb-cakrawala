@@ -1,0 +1,4 @@
+Perintah : opencode --version
+Output   : opencode v2.4.2
+Diambil  : 2026-12-27, Windows (cmd.exe), OpenCode terpasang global via npm
+Catatan  : bukti Tugas 7 - OpenCode sudah terpasang sebelum proyek Laravel 13 dibuat.
