@@ -1,28 +1,50 @@
-# Laravel & dependency
-*.log
-.DS_Store
+# --- Variabel lingkungan: hanya .env.example yang boleh masuk repo ---
 .env
-.env.backup
-.env.production
-.phpactor.json
-.phpunit.result.cache
-/.fleet
-/.idea
-/.nova
-/.phpunit.cache
-/.vscode
-/.zed
+.env.*
+!.env.example
+
+# --- Kredensial lokal: MCP, agen AI, token, sertifikat ---
+.mcp.json
+mcp_config.json
 /auth.json
+.netrc
+.npmrc
+*.pem
+*.p12
+*.pfx
+
+# --- Dependensi & hasil build (di-generate ulang) ---
 /node_modules
+/vendor
 /public/build
 /public/hot
 /public/storage
-/storage/*.key
 /storage/pail
-/vendor
-Homestead.json
-Homestead.yaml
-Thumbs.db
+/storage/*.key
 
-# Kredensial MCP lokal (Stitch API key) - jangan pernah di-commit
-.mcp.json
+# --- Database SQLite lokal (database online di Supabase PostgreSQL) ---
+/database/*.sqlite
+/database/*.sqlite-*
+
+# --- Log, cache pengujian, dan artefak alat screenshot ---
+*.log
+.phpunit.result.cache
+/.phpunit.cache
+/coverage
+/test-results/
+/playwright-report/
+
+# --- Konfigurasi lokal Vercel / Supabase CLI ---
+/.vercel
+/.supabase
+
+# --- IDE, editor, dan OS ---
+.phpactor.json
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+.DS_Store
+Thumbs.db
+Desktop.ini
