@@ -1,7 +1,108 @@
 <?php
 
+use App\Http\Controllers\Admin\BeritaController as AdminBeritaController;
+use App\Http\Controllers\Admin\DashboardController as AdminDashboardController;
+use App\Http\Controllers\Admin\FasilitasController as AdminFasilitasController;
+use App\Http\Controllers\Admin\PenggunaController as AdminPenggunaController;
+use App\Http\Controllers\Admin\PengumumanController as AdminPengumumanController;
+use App\Http\Controllers\Admin\ProgramStudiController as AdminProgramStudiController;
+use App\Http\Controllers\Admin\StartupController as AdminStartupController;
+use App\Http\Controllers\AuthController;
+use App\Http\Controllers\BeritaController;
+use App\Http\Controllers\FasilitasController;
+use App\Http\Controllers\HomeController;
+use App\Http\Controllers\InkubatorController;
+use App\Http\Controllers\PengumumanController;
+use App\Http\Controllers\ProfilController;
+use App\Http\Controllers\ProdiController;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('welcome');
+/*
+|--------------------------------------------------------------------------
+| Rute Publik
+|--------------------------------------------------------------------------
+*/
+
+Route::get('/', [HomeController::class, 'index'])->name('home');
+Route::get('/berita', [BeritaController::class, 'index'])->name('berita.index');
+Route::get('/berita/{slug}', [BeritaController::class, 'show'])->name('berita.show');
+Route::get('/pengumuman', [PengumumanController::class, 'index'])->name('pengumuman.index');
+Route::get('/pengumuman/{slug}', [PengumumanController::class, 'show'])->name('pengumuman.show');
+Route::get('/profil', [ProfilController::class, 'index'])->name('profil');
+Route::get('/program-studi', [ProdiController::class, 'index'])->name('prodi.index');
+Route::get('/fasilitas', [FasilitasController::class, 'index'])->name('fasilitas.index');
+Route::get('/inkubator', [InkubatorController::class, 'index'])->name('inkubator.index');
+Route::get('/inkubator/{slug}', [InkubatorController::class, 'show'])->name('inkubator.show');
+
+/*
+|--------------------------------------------------------------------------
+| Autentikasi (session guard manual, tanpa registrasi publik)
+|--------------------------------------------------------------------------
+*/
+
+Route::middleware('guest')->group(function () {
+    Route::get('/login', [AuthController::class, 'showLogin'])->name('login');
+    Route::post('/login', [AuthController::class, 'login'])
+        ->middleware('throttle:10,1')
+        ->name('login.store');
 });
+
+Route::post('/logout', [AuthController::class, 'logout'])
+    ->middleware('auth')
+    ->name('logout');
+
+/*
+|--------------------------------------------------------------------------
+| Panel Admin — Admin dan Editor
+|--------------------------------------------------------------------------
+*/
+
+Route::prefix('admin')
+    ->name('admin.')
+    ->middleware(['auth', 'role:admin,editor'])
+    ->group(function () {
+        Route::get('/', [AdminDashboardController::class, 'index'])->name('dashboard');
+
+        Route::resource('berita', AdminBeritaController::class)
+            ->except(['show'])
+            ->parameters(['berita' => 'berita']);
+
+        Route::resource('pengumuman', AdminPengumumanController::class)
+            ->except(['show'])
+            ->parameters(['pengumuman' => 'pengumuman']);
+
+        Route::resource('startups', AdminStartupController::class)
+            ->except(['show'])
+            ->parameters(['startups' => 'startup']);
+    });
+
+/*
+|--------------------------------------------------------------------------
+| Panel Admin — Khusus Admin (editor mendapat 403)
+|--------------------------------------------------------------------------
+*/
+
+Route::prefix('admin')
+    ->name('admin.')
+    ->middleware(['auth', 'role:admin'])
+    ->group(function () {
+        Route::resource('program-studi', AdminProgramStudiController::class)
+            ->except(['show'])
+            ->parameters(['program-studi' => 'prodi'])
+            ->names([
+                'index' => 'prodi.index',
+                'create' => 'prodi.create',
+                'store' => 'prodi.store',
+                'edit' => 'prodi.edit',
+                'update' => 'prodi.update',
+                'destroy' => 'prodi.destroy',
+            ]);
+
+        Route::resource('fasilitas', AdminFasilitasController::class)
+            ->except(['show'])
+            ->parameters(['fasilitas' => 'fasilitas']);
+
+        Route::resource('pengguna', AdminPenggunaController::class)
+            ->except(['show'])
+            ->parameters(['pengguna' => 'pengguna']);
+    });

@@ -1,0 +1,32 @@
+﻿
+   PASS  Tests\Unit\ExampleTest
+  Γ£ô that true is true
+
+   PASS  Tests\Feature\AdminBeritaTest
+  Γ£ô admin bisa membuat berita dengan slug unik                                                                   0.47s  
+  Γ£ô validasi server menolak input tidak valid                                                                    0.04s  
+
+   PASS  Tests\Feature\AdminStartupTest
+  Γ£ô editor bisa kelola startup dengan produk dan hapus cascade                                                   0.07s  
+
+   PASS  Tests\Feature\AuthTest
+  Γ£ô admin bisa login dan logout                                                                                  0.07s  
+  Γ£ô login dengan password salah menolak dan mengembalikan error email                                            0.23s  
+
+   PASS  Tests\Feature\ExampleTest
+  Γ£ô the application returns a successful response                                                                0.04s  
+
+   PASS  Tests\Feature\PortalPublikTest
+  Γ£ô homepage menampilkan konten publik dan startup unggulan                                                      0.05s  
+  Γ£ô detail berita published tampil dan draft 404                                                                 0.04s  
+  Γ£ô publik bisa memfilter startup dan melihat detail produk                                                      0.05s  
+
+   PASS  Tests\Feature\RoleAccessTest
+  Γ£ô editor ditolak 403 pada manajemen pengguna                                                                   0.04s  
+  Γ£ô editor ditolak 403 pada prodi dan fasilitas tetapi boleh kelola berita                                       0.06s  
+
+  Tests:    12 passed (98 assertions)
+  Duration: 1.67s
+
+
+

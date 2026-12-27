@@ -67,12 +67,27 @@ Tautan: https://github.com/idhafira/portal-stb-cakrawala (repo **Public**, branc
 | `01-repo-beranda.png` | Halaman utama repo: badge Public, branch `main`, struktur Laravel 13 (`app/`, `bootstrap/`, `config/`, `database/`, `public/`, `resources/`, `routes/`, `tests/`) + `docs/` + `design/` + `.env.example` |
 | `02-riwayat-commit.png` | Halaman Commits branch `main`: commit `docs: tambahkan tautan repositori GitHub di README`, `chore: inisialisasi proyek Laravel 13 dan bukti opencode --version`, dan commit desain/MCP sebelumnya |
 
-## Folder yang masih menunggu aplikasi berjalan
+## Folder `desktop-1366/` dan `mobile-360/` — screenshot aplikasi Laravel (data nyata)
+
+Diambil dari aplikasi Laravel lokal yang berjalan dengan database MySQL `stb-cakrawala` hasil `php artisan migrate:fresh --seed` pada 27 Desember 2026. Semua halaman diuji tanpa overflow horizontal di lebar 1366 px dan 360 px. Screenshot ini akan dilengkapi/diganti dengan screenshot aplikasi online Vercel pada Tugas 12.
+
+| File (sama di kedua folder) | Isi |
+|---|---|
+| `home.png`, `berita-index.png`, `berita-show.png`, `pengumuman-index.png`, `pengumuman-show.png`, `profil.png`, `prodi.png`, `fasilitas.png` | Halaman publik dengan data nyata (6 berita, 4 pengumuman, 3 prodi, 4 fasilitas) |
+| `inkubator-index.png`, `inkubator-filter.png`, `inkubator-show.png` | Modul Inkubator Bisnis: daftar + filter kategori, detail startup Kopi Loka beserta produk dan harga |
+| `login.png` | Halaman login panel admin |
+| `admin-dashboard.png` | Dashboard admin: statistik, berita terbaru, startup terbaru |
+| `admin-berita.png`, `admin-berita-create.png`, `admin-berita-edit.png` | CRUD berita |
+| `admin-pengumuman.png`, `admin-pengumuman-edit.png` | CRUD pengumuman |
+| `admin-startups.png`, `admin-startups-create.png`, `admin-startups-edit.png` | CRUD startup + repeater produk (Alpine.js) |
+| `admin-prodi.png`, `admin-fasilitas.png`, `admin-pengguna.png` | Modul khusus admin |
+| `admin-sidebar-open.png` (mobile) | Sidebar off-canvas terbuka di 360 px, ditutup dengan Escape |
+| `editor-403-pengguna.png` (kedua folder), `editor-403-prodi.png`, `editor-403-fasilitas.png` | Bukti editor mendapat HTTP 403 pada URL modul admin-only |
+
+## Folder yang masih menunggu aplikasi online
 
 | Folder | Isi yang direncanakan |
 |---|---|
-| `desktop-1366/` | Screenshot aplikasi Laravel online (Vercel) di lebar 1366 px |
-| `mobile-360/` | Screenshot aplikasi Laravel online (Vercel) di lebar 360 px |
 | `supabase/` | Screenshot dashboard, Table Editor, dan Storage Supabase |
 | `vercel/` | Screenshot dashboard Vercel dan aplikasi online |
 

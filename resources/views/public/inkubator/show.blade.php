@@ -21,6 +21,26 @@
             default => 'bg-slate-100 text-slate-700 ring-1 ring-inset ring-slate-500/15',
         };
         $namaProdi = $startup->programStudi->nama ?? '-';
+
+        $instagramUrl = null;
+        $instagramHandle = null;
+
+        if (filled($startup->instagram)) {
+            $ig = trim((string) $startup->instagram);
+
+            if (preg_match('#^https?://#i', $ig)) {
+                $instagramUrl = $ig;
+                $path = trim((string) parse_url($ig, PHP_URL_PATH), '/');
+                $username = ltrim(explode('/', $path)[0] ?? '', '@');
+            } else {
+                $username = ltrim($ig, '@');
+                $instagramUrl = 'https://www.instagram.com/' . $username;
+            }
+
+            if ($username !== '') {
+                $instagramHandle = '@' . $username;
+            }
+        }
     @endphp
 
     {{-- Header profil startup --}}
@@ -146,14 +166,14 @@
                                     </li>
                                 @endif
 
-                                @if ($startup->instagram)
+                                @if ($instagramUrl)
                                     <li>
-                                        <a href="{{ str_starts_with((string) $startup->instagram, 'http') ? $startup->instagram : 'https://instagram.com/' . ltrim((string) $startup->instagram, '@') }}"
+                                        <a href="{{ $instagramUrl }}"
                                            target="_blank"
                                            rel="noopener noreferrer"
                                            class="inline-flex min-h-11 items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-navy-900 transition-colors hover:border-gold-400 hover:bg-gold-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 focus-visible:ring-offset-2">
                                             <x-icon name="at-symbol" class="h-4 w-4 text-gold-600" />
-                                            {{ str_starts_with((string) $startup->instagram, '@') ? $startup->instagram : '@' . ltrim((string) $startup->instagram, '@') }}
+                                            {{ $instagramHandle ?? $instagramUrl }}
                                         </a>
                                     </li>
                                 @endif
