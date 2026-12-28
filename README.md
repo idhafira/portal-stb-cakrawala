@@ -8,17 +8,17 @@ Portal institusi perguruan tinggi fiktif dengan modul **Inkubator Bisnis Mahasis
 | **NIM** | C050425010 |
 | **Kelas / absen** | WEB 3B / 5 |
 | **Mata kuliah** | Pemrograman Berbasis Web — UAS berbasis project |
-| **Institusi (fiktif)** | Politeknik Negeri Banjarmasin |
+| **Institusi (fiktif)** | Sekolah Tinggi Bisnis Cakrawala (STB Cakrawala) |
 | **Modul khusus** | Inkubator Bisnis Mahasiswa dan Produk (`startups`, `startup_products`) |
 
 ## Tautan Penting
 
 | Kebutuhan | Tautan | Status |
 |---|---|---|
-| Aplikasi online (Vercel) | _diisi setelah deploy_ | Belum |
+| Aplikasi online (Vercel) | https://portal-stb-cakrawala.vercel.app | Aktif |
 | Repositori GitHub | https://github.com/idhafira/portal-stb-cakrawala | Aktif |
 | Video demo YouTube (5–8 menit, unlisted/public) | _diisi setelah rekam_ | Belum |
-| Laporan praktikum PDF | `Laporan_UAS_WEB_Muhammad_Idhafi_Ramadhan_C050425010.pdf` | Belum |
+| Laporan UAS PDF | `Laporan_UAS_WEB_Muhammad_Idhafi_Ramadhan_C050425010.pdf` | Belum |
 | Akun admin uji | dikirim terpisah ke dosen (bukan di repositori ini) | — |
 
 > Jangan pernah menaruh `.env`, API key, password, atau connection string database di repositori ini.
@@ -96,6 +96,15 @@ php artisan serve
 - Akun awal dibuat seeder dari variabel `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `EDITOR_EMAIL`, `EDITOR_PASSWORD` di `.env` (lihat `.env.example`). Kredensial tidak ditulis di repositori.
 - Buka `http://127.0.0.1:8000` untuk portal publik dan `http://127.0.0.1:8000/login` untuk panel admin.
 
+## Deploy (Vercel)
+
+- **URL produksi:** https://portal-stb-cakrawala.vercel.app
+- **Runtime:** Vercel Container (FrankenPHP + Caddy) melalui `Dockerfile`, `Caddyfile`, `.dockerignore`, dan `vercel.json` (`services` + `rewrites`).
+- **Kenapa bukan runtime komunitas `vercel-php`?** Sejak Agustus 2026 bootstrap Node/Rust Vercel tidak lagi mengenali format handler `launcher.launcher` milik `vercel-php` (`ERR_MODULE_NOT_FOUND`), sementara repositorinya sudah diarsipkan. Container runtime resmi Vercel adalah jalur yang didukung untuk Laravel.
+- **Build:** multi-stage Docker — Composer (`--no-dev`), Node 22 (`npm ci && npm run build`), `composer dump-autoload`, `php artisan event:cache`, `php artisan view:cache`; ekstensi PHP `pdo_pgsql`, `pgsql`, `intl`, `zip`, `bcmath`.
+- **Produksi:** database PostgreSQL Supabase (Session Pooler) dan gambar di Supabase Storage (disk `s3`, bucket `images`); konfigurasi rahasia hanya di Environment Variables Vercel (tidak di repositori).
+- **Bukti online:** screenshot di [`docs/screenshots/vercel/`](docs/screenshots/vercel/).
+
 ## Pengujian
 
 ```powershell
@@ -117,11 +126,11 @@ Hasil `php artisan test` disimpan ke `docs/hasil-test.txt`. Minimal 9 feature te
 
 - [x] Tugas 1 — PRD (`docs/PRD.md`)
 - [x] Tugas 2 — `AGENTS.md` dan prompt desain (`docs/prompt-desain.md`)
-- [ ] Tugas 3–5 — akun Stitch, desain + 2 revisi, API key (screenshot)
-- [ ] Tugas 6 — MCP Stitch → `design/`
-- [ ] Tugas 7 — OpenCode + proyek Laravel 13 + repo GitHub
-- [ ] Tugas 8 — frontend publik (Blade + Tailwind + Alpine)
-- [ ] Tugas 9 — backend, role, CRUD, modul khusus, 9 feature test lulus
-- [ ] Tugas 10–11 — Supabase, migrasi PostgreSQL, Supabase Storage, Data API nonaktif
-- [ ] Tugas 12 — deploy Vercel + uji fitur online
+- [x] Tugas 3–5 — akun Stitch, desain + 2 revisi, API key (screenshot)
+- [x] Tugas 6 — MCP Stitch → `design/`
+- [x] Tugas 7 — OpenCode + proyek Laravel 13 + repo GitHub
+- [x] Tugas 8 — frontend publik (Blade + Tailwind + Alpine)
+- [x] Tugas 9 — backend, role, CRUD, modul khusus, 12 feature test lulus
+- [x] Tugas 10–11 — Supabase, migrasi PostgreSQL, Supabase Storage, Data API nonaktif
+- [x] Tugas 12 — deploy Vercel + uji fitur online (https://portal-stb-cakrawala.vercel.app)
 - [ ] Laporan PDF dan video demo YouTube 5–8 menit

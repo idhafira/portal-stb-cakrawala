@@ -110,10 +110,17 @@ Diambil dari aplikasi Laravel lokal yang berjalan dengan database MySQL `stb-cak
 |---|---|
 | `php-artisan-test.png` | Screenshot terminal VS Code yang menjalankan `php artisan test`: 12 passed (98 assertions) — dari `SS/SS DOKUMENTASI.docx` (gambar 4) |
 
-## Folder `vercel/` — menunggu deploy
+## Folder `vercel/` — bukti Tugas 12
 
-| Folder | Isi yang direncanakan |
+Semua screenshot online diambil dari **https://portal-stb-cakrawala.vercel.app** pada 28 Desember 2026.
+
+| File | Isi |
 |---|---|
-| `vercel/` | Screenshot dashboard Vercel dan aplikasi online di URL Vercel |
+| `dashboard.png` | Halaman Overview Vercel proyek `portal-stb-cakrawala`: Production Deployment berstatus **Ready**, domain `portal-stb-cakrawala.vercel.app`, sumber branch `main` commit `5e17bd7` (`fix(deploy): migrasi ke Vercel Container (FrankenPHP + Dockerfile)`), dan preview halaman beranda tampil — dari `SS/SS DOKUMENTASI.docx` (gambar 18, versi terbaru) |
+| `home-desktop.png` | Beranda online tampilan desktop 1440×900: hero “Tumbuhkan Ide, Bangun Bisnis Nyata”, strip statistik, navigasi lengkap, CSS & font termuat |
+| `home-mobile.png` | Beranda online tampilan mobile 390×844: layout responsif, tombol menu hamburger, CTA bertumpuk rapi |
+| `inkubator.png` | Halaman publik `/inkubator` online (tangkapan penuh): 7 startup, 13 produk aktif; kartu **Komiku** tampil dengan logo yang tersimpan di **Supabase Storage** |
+
+> **Catatan:** angka *Error Rate* 38,8% pada grafik Observability 6 jam di `dashboard.png` masih memuat kegagalan deployment lama sebelum migrasi ke container; deployment terbaru berstatus **Ready** dan seluruh halaman publik serta login admin/editor sudah diverifikasi berjalan di domain baru. Login admin → 200 di semua modul; editor → 200 di Berita/Pengumuman/Startup dan **403** di Pengguna, Program Studi, Fasilitas.
 
 > **Keamanan:** jangan pernah menaruh screenshot API key, S3 access key, file `.env`, password, atau connection string yang belum disamarkan di repositori ini. Screenshot modal S3 access key dari `SS/SS DOKUMENTASI.docx` (gambar 8) hanya disimpan dalam versi tersamar (`supabase/s3-access-key-tersamar.png`); nilai asli access key ID dan secret key ditutup kotak hitam. Tetap disarankan merotasi/revoke access key yang sempat tertangkap layar tanpa sensor.
