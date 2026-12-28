@@ -58,14 +58,21 @@ Semua file di folder ini adalah salinan yang sudah dinamai ulang dari folder ars
 
 Daftar perubahan tiap revisi ada di tabel **Daftar Revisi dan Bukti** pada `docs/prompt-desain.md`.
 
+## `tools/` — bukti versi alat bantu agen (Tugas 7)
+
+| File | Isi |
+|---|---|
+| `opencode-version.png` | Output terminal `opencode --version` (`opencode v2.4.2`) |
+| `agy-version.png` | Output terminal `agy --version` (`1.6.4`) |
+
 ## `github/` — bukti Tugas 7 (repositori Git)
 
 Tautan: https://github.com/idhafira/portal-stb-cakrawala (repo **Public**, branch `main`)
 
 | File | Isi |
 |---|---|
-| `01-repo-beranda.png` | Halaman utama repo: badge Public, branch `main`, struktur Laravel 13 (`app/`, `bootstrap/`, `config/`, `database/`, `public/`, `resources/`, `routes/`, `tests/`) + `docs/` + `design/` + `.env.example` |
-| `02-riwayat-commit.png` | Halaman Commits branch `main`: commit `docs: tambahkan tautan repositori GitHub di README`, `chore: inisialisasi proyek Laravel 13 dan bukti opencode --version`, dan commit desain/MCP sebelumnya |
+| `01-repo-beranda.png` | Halaman utama repo `idhafira/portal-stb-cakrawala`: badge **Public**, branch `main` (27 commits, terbaru `449ee49`), struktur Laravel 13 (`app/`, `bootstrap/`, `config/`, `database/`, `public/`, `resources/`, `routes/`, `tests/`) + `design/` + `docs/` + `.dockerignore` + `.env.example` + `AGENTS.md` + `Caddyfile`, serta deskripsi & tautan `portal-stb-cakrawala.vercel.app` di panel About — dari `SS/SS DOKUMENTASI.docx` (gambar 19) |
+| `02-riwayat-commit.png` | Halaman Commits branch `main` (28 Des 2026): menampilkan riwayat commit dari `449ee49` (bukti online Tugas 12) hingga `3eeed99` (bukti Supabase Tugas 10 & hasil test), termasuk migrasi Vercel Container (`5e17bd7`) dan bukti Storage (`672cd2a`) — dari `SS/SS DOKUMENTASI.docx` (gambar 20) |
 
 ## Folder `desktop-1366/` dan `mobile-360/` — screenshot aplikasi Laravel (data nyata)
 
