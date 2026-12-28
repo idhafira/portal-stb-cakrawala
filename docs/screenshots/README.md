@@ -91,6 +91,7 @@ Diambil dari aplikasi Laravel lokal yang berjalan dengan database MySQL `stb-cak
 | `dashboard.png` | Dashboard proyek Supabase `portal-stb-cakrawala` (status Healthy, region Southeast Asia/Singapore) — dari `SS/SS DOKUMENTASI.docx` (gambar 5) |
 | `data-api-nonaktif.png` | Halaman Integrations → Data API dengan toggle **Enable Data API nonaktif** — dari `SS/SS DOKUMENTASI.docx` (gambar 6) |
 | `storage-bucket.png` | Bucket Storage `images` berstatus **PUBLIC** (masih kosong; perbarui setelah uji unggah gambar Tugas 11) — dari `SS/SS DOKUMENTASI.docx` (gambar 7) |
+| `s3-access-key-tersamar.png` | Modal "Save your new access key" dengan **Access key ID** dan **Secret access key** ditutup kotak hitam bertuliskan "Access key disamarkan" dan "Secret key disamarkan" — dari `SS/SS DOKUMENTASI.docx` (gambar 8, versi tersamar) |
 | `table-editor.png` | **Belum ada** — diambil setelah `php artisan migrate:fresh --seed --force` ke PostgreSQL Supabase |
 
 ## Folder `test/` — bukti hasil pengujian
@@ -105,4 +106,4 @@ Diambil dari aplikasi Laravel lokal yang berjalan dengan database MySQL `stb-cak
 |---|---|
 | `vercel/` | Screenshot dashboard Vercel dan aplikasi online di URL Vercel |
 
-> **Keamanan:** jangan pernah menaruh screenshot API key, S3 access key, file `.env`, password, atau connection string yang belum disamarkan di repositori ini. Screenshot modal S3 access key di `SS/SS DOKUMENTASI.docx` (gambar 8) sengaja **tidak** disalin karena memperlihatkan access key ID dan secret key asli.
+> **Keamanan:** jangan pernah menaruh screenshot API key, S3 access key, file `.env`, password, atau connection string yang belum disamarkan di repositori ini. Screenshot modal S3 access key dari `SS/SS DOKUMENTASI.docx` (gambar 8) hanya disimpan dalam versi tersamar (`supabase/s3-access-key-tersamar.png`); nilai asli access key ID dan secret key ditutup kotak hitam. Tetap disarankan merotasi/revoke access key yang sempat tertangkap layar tanpa sensor.
