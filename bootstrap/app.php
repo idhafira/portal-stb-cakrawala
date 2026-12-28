@@ -12,6 +12,10 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
+        // Vercel berada di belakang reverse proxy (X-Forwarded-*).
+        // Percayai proxy agar URL aset, redirect, dan cookie memakai HTTPS.
+        $middleware->trustProxies(at: '*');
+
         $middleware->alias([
             'role' => EnsureUserRole::class,
         ]);
