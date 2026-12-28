@@ -92,7 +92,14 @@ Diambil dari aplikasi Laravel lokal yang berjalan dengan database MySQL `stb-cak
 | `data-api-nonaktif.png` | Halaman Integrations → Data API dengan toggle **Enable Data API nonaktif** — dari `SS/SS DOKUMENTASI.docx` (gambar 6) |
 | `storage-bucket.png` | Bucket Storage `images` berstatus **PUBLIC** (masih kosong; perbarui setelah uji unggah gambar Tugas 11) — dari `SS/SS DOKUMENTASI.docx` (gambar 7) |
 | `s3-access-key-tersamar.png` | Modal "Save your new access key" dengan **Access key ID** dan **Secret access key** ditutup kotak hitam bertuliskan "Access key disamarkan" dan "Secret key disamarkan" — dari `SS/SS DOKUMENTASI.docx` (gambar 8, versi tersamar) |
-| `table-editor.png` | **Belum ada** — diambil setelah `php artisan migrate:fresh --seed --force` ke PostgreSQL Supabase |
+| `table-editor.png` | Table Editor Supabase pada tabel `startups` (6 baris: Kopi Loka, EduPintar, Tenun Aria, HijauKita, FinTrack, Dapur Bunda) — sidebar memperlihatkan seluruh tabel aplikasi |
+| `table-editor-beritas.png` | Table Editor tabel `beritas` (6 baris) |
+| `table-editor-pengumumans.png` | Table Editor tabel `pengumumans` (4 baris) |
+| `table-editor-program-studi.png` | Table Editor tabel `program_studis` (3 baris) |
+| `table-editor-fasilitas.png` | Table Editor tabel `fasilitas` (4 baris) |
+| `seeder-berhasil.png` | Output terminal `php artisan db:seed --force`: UserSeeder, ProdiSeeder, FasilitasSeeder, BeritaSeeder, PengumumanSeeder, StartupSeeder semuanya DONE |
+
+> Screenshot Table Editor dan seeder diambil dari aplikasi Supabase pada 28 Desember 2026 (sumber: `Pictures/Screenshots/Screenshot 2026-12-28 161241–161520.png`). Screenshot tabel `users` sengaja tidak dimasukkan karena memperlihatkan hash password.
 
 ## Folder `test/` — bukti hasil pengujian
 
