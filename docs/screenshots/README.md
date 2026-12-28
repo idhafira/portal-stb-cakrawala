@@ -84,11 +84,25 @@ Diambil dari aplikasi Laravel lokal yang berjalan dengan database MySQL `stb-cak
 | `admin-sidebar-open.png` (mobile) | Sidebar off-canvas terbuka di 360 px, ditutup dengan Escape |
 | `editor-403-pengguna.png` (kedua folder), `editor-403-prodi.png`, `editor-403-fasilitas.png` | Bukti editor mendapat HTTP 403 pada URL modul admin-only |
 
-## Folder yang masih menunggu aplikasi online
+## Folder `supabase/` — bukti Tugas 10–11
+
+| File | Isi |
+|---|---|
+| `dashboard.png` | Dashboard proyek Supabase `portal-stb-cakrawala` (status Healthy, region Southeast Asia/Singapore) — dari `SS/SS DOKUMENTASI.docx` (gambar 5) |
+| `data-api-nonaktif.png` | Halaman Integrations → Data API dengan toggle **Enable Data API nonaktif** — dari `SS/SS DOKUMENTASI.docx` (gambar 6) |
+| `storage-bucket.png` | Bucket Storage `images` berstatus **PUBLIC** (masih kosong; perbarui setelah uji unggah gambar Tugas 11) — dari `SS/SS DOKUMENTASI.docx` (gambar 7) |
+| `table-editor.png` | **Belum ada** — diambil setelah `php artisan migrate:fresh --seed --force` ke PostgreSQL Supabase |
+
+## Folder `test/` — bukti hasil pengujian
+
+| File | Isi |
+|---|---|
+| `php-artisan-test.png` | Screenshot terminal VS Code yang menjalankan `php artisan test`: 12 passed (98 assertions) — dari `SS/SS DOKUMENTASI.docx` (gambar 4) |
+
+## Folder `vercel/` — menunggu deploy
 
 | Folder | Isi yang direncanakan |
 |---|---|
-| `supabase/` | Screenshot dashboard, Table Editor, dan Storage Supabase |
-| `vercel/` | Screenshot dashboard Vercel dan aplikasi online |
+| `vercel/` | Screenshot dashboard Vercel dan aplikasi online di URL Vercel |
 
-> **Keamanan:** jangan pernah menaruh screenshot API key yang belum disamarkan, file `.env`, password, atau connection string di repositori ini.
+> **Keamanan:** jangan pernah menaruh screenshot API key, S3 access key, file `.env`, password, atau connection string yang belum disamarkan di repositori ini. Screenshot modal S3 access key di `SS/SS DOKUMENTASI.docx` (gambar 8) sengaja **tidak** disalin karena memperlihatkan access key ID dan secret key asli.
