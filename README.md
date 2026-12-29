@@ -17,8 +17,8 @@ Portal institusi perguruan tinggi fiktif dengan modul **Inkubator Bisnis Mahasis
 |---|---|---|
 | Aplikasi online (Vercel) | https://portal-stb-cakrawala.vercel.app | Aktif |
 | Repositori GitHub | https://github.com/idhafira/portal-stb-cakrawala | Aktif |
-| Video demo YouTube (5–8 menit, unlisted/public) | _diisi setelah rekam_ | Belum |
-| Laporan UAS PDF | `Laporan_UAS_WEB_Muhammad_Idhafi_Ramadhan_C050425010.pdf` | Belum |
+| Video demo YouTube (unlisted/public) | https://youtu.be/yUcuw7VZDbA | Aktif |
+| Laporan UAS PDF | [`docs/laporan/Laporan_UAS_WEB_Muhammad_Idhafi_Ramadhan_C050425010.pdf`](docs/laporan/Laporan_UAS_WEB_Muhammad_Idhafi_Ramadhan_C050425010.pdf) | Selesai |
 | Akun admin uji | dikirim terpisah ke dosen (bukan di repositori ini) | — |
 
 > Jangan pernah menaruh `.env`, API key, password, atau connection string database di repositori ini.
@@ -133,4 +133,5 @@ Hasil `php artisan test` disimpan ke `docs/hasil-test.txt`. Minimal 9 feature te
 - [x] Tugas 9 — backend, role, CRUD, modul khusus, 12 feature test lulus
 - [x] Tugas 10–11 — Supabase, migrasi PostgreSQL, Supabase Storage, Data API nonaktif
 - [x] Tugas 12 — deploy Vercel + uji fitur online (https://portal-stb-cakrawala.vercel.app)
-- [ ] Laporan PDF dan video demo YouTube 5–8 menit
+- [x] Laporan PDF (`docs/laporan/Laporan_UAS_WEB_Muhammad_Idhafi_Ramadhan_C050425010.pdf`)
+- [x] Video demo YouTube (https://youtu.be/yUcuw7VZDbA)
