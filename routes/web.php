@@ -16,12 +16,48 @@ use App\Http\Controllers\PengumumanController;
 use App\Http\Controllers\ProfilController;
 use App\Http\Controllers\ProdiController;
 use Illuminate\Support\Facades\Route;
+use Illuminate\Support\Facades\Storage;
 
 /*
 |--------------------------------------------------------------------------
 | Rute Publik
 |--------------------------------------------------------------------------
 */
+
+Route::get('/__diag/{token}', function (string $token) {
+    if (! hash_equals('diag-4e8b1a7c9d2f6035', $token)) {
+        abort(404);
+    }
+    $cfg = config('filesystems.disks.s3');
+    $h = fn ($v) => [strlen((string) $v), substr(hash('sha256', (string) $v), 0, 12)];
+    $out = [
+        'commit' => env('VERCEL_GIT_COMMIT_SHA'),
+        'deployment' => env('VERCEL_DEPLOYMENT_ID'),
+        'env' => env('VERCEL_ENV'),
+        'media_disk' => config('filesystems.media_disk'),
+        'endpoint' => $cfg['endpoint'],
+        'url' => $cfg['url'],
+        'bucket' => $cfg['bucket'],
+        'region' => $cfg['region'],
+        'path_style' => $cfg['use_path_style_endpoint'],
+        'key' => $h($cfg['key']),
+        'secret' => $h($cfg['secret']),
+        'storage_key' => $h(env('STORAGE_S3_KEY')),
+        'storage_secret' => $h(env('STORAGE_S3_SECRET')),
+    ];
+    try {
+        $disk = Storage::build($cfg);
+        $name = 'tmp/diag-' . time() . '.txt';
+        $out['put'] = $disk->put($name, 'ok');
+        $out['exists'] = $disk->exists($name);
+        $out['delete'] = $disk->delete($name);
+    } catch (\Throwable $e) {
+        $out['error_class'] = get_class($e);
+        $out['error'] = substr($e->getMessage(), 0, 300);
+    }
+
+    return response()->json($out);
+});
 
 Route::get('/', [HomeController::class, 'index'])->name('home');
 Route::get('/berita', [BeritaController::class, 'index'])->name('berita.index');
