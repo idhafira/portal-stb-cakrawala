@@ -61,8 +61,10 @@ return [
 
         's3' => [
             'driver' => 's3',
-            'key' => env('AWS_ACCESS_KEY_ID'),
-            'secret' => env('AWS_SECRET_ACCESS_KEY'),
+            // Di Vercel, nama AWS_ACCESS_KEY_ID/AWS_SECRET_ACCESS_KEY dicadangkan sistem dan
+            // nilainya kosong saat runtime, jadi utamakan nama khusus STORAGE_S3_* (fallback ke AWS_*).
+            'key' => env('STORAGE_S3_KEY', env('AWS_ACCESS_KEY_ID')),
+            'secret' => env('STORAGE_S3_SECRET', env('AWS_SECRET_ACCESS_KEY')),
             'region' => env('AWS_DEFAULT_REGION'),
             'bucket' => env('AWS_BUCKET'),
             'url' => env('AWS_URL'),
