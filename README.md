@@ -6,7 +6,7 @@ Portal institusi perguruan tinggi fiktif dengan modul **Inkubator Bisnis Mahasis
 |---|---|
 | **Mahasiswa** | Muhammad Idhafi Ramadhan |
 | **NIM** | C050425010 |
-| **Kelas / absen** | WEB 3B / 5 |
+| **Kelas / absen** | SIKC 3B / 5 |
 | **Mata kuliah** | Pemrograman Berbasis Web — UAS berbasis project |
 | **Institusi (fiktif)** | Sekolah Tinggi Bisnis Cakrawala (STB Cakrawala) |
 | **Modul khusus** | Inkubator Bisnis Mahasiswa dan Produk (`startups`, `startup_products`) |
