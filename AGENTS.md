@@ -6,7 +6,7 @@ Dokumen ini adalah panduan wajib untuk semua agen AI (OpenCode, Antigravity, ata
 
 - **Nama mahasiswa:** Muhammad Idhafi Ramadhan
 - **NIM:** C050425010
-- **Kelas:** WEB 3B — Sistem Informasi Kota Cerdas
+- **Kelas:** SIKC 3B — Sistem Informasi Kota Cerdas
 - **Nomor absen:** 5
 - **Nomor project UAS:** 5
 - **Institusi:** Sekolah Tinggi Bisnis Cakrawala (STB Cakrawala) — institusi fiktif
