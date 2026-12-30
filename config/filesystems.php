@@ -68,7 +68,8 @@ return [
             'url' => env('AWS_URL'),
             'endpoint' => env('AWS_ENDPOINT'),
             'use_path_style_endpoint' => env('AWS_USE_PATH_STYLE_ENDPOINT', false),
-            'throw' => false,
+            // Lempar exception saat unggah gagal agar tidak diam-diam menyimpan path "0"/false ke database.
+            'throw' => true,
             'report' => false,
         ],
 

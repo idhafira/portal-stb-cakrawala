@@ -16,45 +16,12 @@ use App\Http\Controllers\PengumumanController;
 use App\Http\Controllers\ProfilController;
 use App\Http\Controllers\ProdiController;
 use Illuminate\Support\Facades\Route;
-use Illuminate\Support\Facades\Storage;
 
 /*
 |--------------------------------------------------------------------------
 | Rute Publik
 |--------------------------------------------------------------------------
 */
-
-Route::get('/__diag/{token}', function (string $token) {
-    if (! hash_equals('diag-7f3a9c2e5b1d4f60', $token)) {
-        abort(404);
-    }
-    $cfg = config('filesystems.disks.s3');
-    $out = [
-        'media_disk' => config('filesystems.media_disk'),
-        'endpoint' => $cfg['endpoint'],
-        'url' => $cfg['url'],
-        'bucket' => $cfg['bucket'],
-        'region' => $cfg['region'],
-        'path_style' => $cfg['use_path_style_endpoint'],
-        'key_len' => strlen((string) $cfg['key']),
-        'secret_len' => strlen((string) $cfg['secret']),
-        'key_hash' => substr(hash('sha256', (string) $cfg['key']), 0, 12),
-        'secret_hash' => substr(hash('sha256', (string) $cfg['secret']), 0, 12),
-    ];
-    try {
-        $cfg['throw'] = true;
-        $disk = Storage::build($cfg);
-        $name = 'tmp/diag-' . time() . '.txt';
-        $out['put'] = $disk->put($name, 'ok');
-        $out['exists'] = $disk->exists($name);
-        $out['delete'] = $disk->delete($name);
-    } catch (\Throwable $e) {
-        $out['error_class'] = get_class($e);
-        $out['error'] = substr($e->getMessage(), 0, 500);
-    }
-
-    return response()->json($out);
-});
 
 Route::get('/', [HomeController::class, 'index'])->name('home');
 Route::get('/berita', [BeritaController::class, 'index'])->name('berita.index');
